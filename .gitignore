@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+._*
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Zugangsdaten und Schlüssel – gehören nie ins Repository
+*.conf
+*.key
+*.pem
+.env
+wireguard/
