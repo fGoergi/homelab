@@ -1,0 +1,2154 @@
+2026-09-25 20:03:44 - Attempting to retrieve the root directory of the data partition.
+2026-09-25 20:03:44 - Found 3 handles that supported SimpleFileSystem
+2026-09-25 20:03:44 - Checking handle 0 (95913918)
+2026-09-25 20:03:44 - Handle is own partition
+2026-09-25 20:03:44 - Checking handle 1 (9590AC18)
+2026-09-25 20:03:44 - HD node found: MBR type(2), Signature type(2), Part #(2), Start LBA(526336), Num Sectors(522240)
+2026-09-25 20:03:44 - Self node: MBR type(2), Signature type(2), Part #(1), Start LBA(2048), Num Sectors(524288)
+2026-09-25 20:03:44 - Checking handle 2 (95932D98)
+2026-09-25 20:03:44 - Found 8 handles that supported Block I/O protocol
+2026-09-25 20:03:44 - HD node found: MBR type(2), Signature type(2), Signature(50415353-CE04-4F8F-AC32-6F3693F43704), Part #(1), Start LBA(2048), Num Sectors(524288)
+2026-09-25 20:03:44 - HD node found: MBR type(2), Signature type(2), Signature(50415353-6343-46C0-B68C-69EE6326F32B), Part #(2), Start LBA(526336), Num Sectors(522240)
+2026-09-25 20:03:44 - HD node found: MBR type(2), Signature type(2), Signature(50415353-2A40-4503-B2F7-474E00EBFBAA), Part #(3), Start LBA(1048576), Num Sectors(1048543)
+2026-09-25 20:03:44 - Found DMA Test Partition
+2026-09-25 20:03:44 - Successfully obtained Block I/O protocol
+2026-09-25 20:03:44 - Successfully obtained Partition Info protocol
+2026-09-25 20:03:44 - Revision:  0x1000
+2026-09-25 20:03:44 - Type:      0x2
+2026-09-25 20:03:44 - System:    0x0
+2026-09-25 20:03:44 - GPT - PartitionTypeGUID:    EBD0A0A2-B9E5-4433-87C0-68B6B72699C7
+2026-09-25 20:03:44 - GPT - UniquePartitionGUID:  50415353-2A40-4503-B2F7-474E00EBFBAA
+2026-09-25 20:03:44 - GPT - StartingLBA:          0x100000
+2026-09-25 20:03:44 - GPT - EndingLBA:            0x1FFFDE
+2026-09-25 20:03:44 - GPT - Attributes:           0x0
+2026-09-25 20:03:44 - GPT - PartitionName:        DMA Test Partition
+2026-09-25 20:03:44 - Media ID:      0x00000000
+2026-09-25 20:03:44 - Removable:     yes
+2026-09-25 20:03:44 - Media Present: yes
+2026-09-25 20:03:44 - Logical Part:  yes
+2026-09-25 20:03:44 - Read-only:     no
+2026-09-25 20:03:44 - Write cache:   no
+2026-09-25 20:03:44 - Block size:    512
+2026-09-25 20:03:44 - Align:         0
+2026-09-25 20:03:44 - Last block:    0xFFFDE
+2026-09-25 20:03:44 - Lowest LBA:            0x0
+2026-09-25 20:03:44 - Log blks per phys blk: 0
+2026-09-25 20:03:44 - Optimal transfer len:  0
+2026-09-25 20:03:44 - Found 3 file systems
+2026-09-25 20:03:44 - [FS0]
+2026-09-25 20:03:44 - PciRoot(0x0)/Pci(0x14,0x0)/USB(0x7,0x0)/HD(1,GPT,50415353-CE04-4F8F-AC32-6F3693F43704,0x800,0x80000)
+2026-09-25 20:03:45 - File system info buffer size: 38
+2026-09-25 20:03:45 - Label: "", Mode: RW, Free space: 247 MB / 255 MB (96%)
+2026-09-25 20:03:45 - [FS1]
+2026-09-25 20:03:45 - PciRoot(0x0)/Pci(0x14,0x0)/USB(0x7,0x0)/HD(2,GPT,50415353-6343-46C0-B68C-69EE6326F32B,0x80800,0x7F800)
+2026-09-25 20:03:45 - File system info buffer size: 38
+2026-09-25 20:03:45 - Label: "", Mode: RW, Free space: 246 MB / 254 MB (96%)
+2026-09-25 20:03:45 - [FS2]
+2026-09-25 20:03:45 - PciRoot(0x0)/Pci(0x1B,0x0)/Pci(0x0,0x0)/NVMe(0x1,7F-8B-13-46-8B-44-1B-00)/HD(2,GPT,754B5531-458B-4480-B97E-BC0EAF51F526,0x40800,0x64000)
+2026-09-25 20:03:45 - File system info buffer size: 38
+2026-09-25 20:03:45 - Label: "", Mode: RW, Free space: 161 MB / 196 MB (82%)
+2026-09-25 20:03:45 - Disabling watchdog timer (Result: Success)
+2026-09-25 20:03:45 - Could not find Simple Network protocol from image device handle
+2026-09-25 20:03:45 - Found 3 handles that supported Simple Network
+2026-09-25 20:03:45 - Handle 0 - 9580F798
+2026-09-25 20:03:45 - [0] State: 2
+2026-09-25 20:03:45 - [0] HW addr size: 6
+2026-09-25 20:03:45 - [0] CurrentAddress: XX:XX:XX:XX:XX:XX
+2026-09-25 20:03:45 - [0] PermanentAddress: XX:XX:XX:XX:XX:XX
+2026-09-25 20:03:45 - [0] IfType: 1
+2026-09-25 20:03:45 - [0] MacAddressChangeable: 1
+2026-09-25 20:03:45 - [0] MediaPresentSupported: 1
+2026-09-25 20:03:45 - [0] MediaPresent: 0
+2026-09-25 20:03:46 - Found first handle supporting Simple Network protocol
+2026-09-25 20:03:46 - HW addr size: 6
+2026-09-25 20:03:46 - CurrentAddress: XX:XX:XX:XX:XX:XX
+2026-09-25 20:03:46 - PermanentAddress: XX:XX:XX:XX:XX:XX
+2026-09-25 20:03:46 - {0} B625B186-E063-44F7-8905-6A74DC6F52B4
+2026-09-25 20:03:46 - {1} 7F1647C8-B76E-44B2-A565-F70FF19CD19E
+2026-09-25 20:03:46 - {2} D9760FF3-3CCA-4267-80F9-7527FAFA4223
+2026-09-25 20:03:46 - {3} 9FB9A8A1-2F4A-43A6-889C-D0F7B6C47AD5
+2026-09-25 20:03:46 - {4} 66ED4721-3C98-4D3E-81E3-D03DD39A7254
+2026-09-25 20:03:46 - {5} EC20EB79-6C1A-4664-9A0D-D2E4CC16D664
+2026-09-25 20:03:46 - {6} 937FE521-95AE-4D1A-8929-48BCD90AD31A
+2026-09-25 20:03:46 - {7} EC835DD3-FE0F-617B-A621-B350C3E13388
+2026-09-25 20:03:46 - {8} B95E9FDA-26DE-48D2-8807-1F9107AC5E3A
+2026-09-25 20:03:46 - {9} 2FE800BE-8F01-4AA6-946B-D71388E1833F
+2026-09-25 20:03:46 - {10} 9D9A39D8-BD42-4A73-A4D5-8EE94BE11380
+2026-09-25 20:03:46 - {11} 83F01464-99BD-45E5-B383-AF6305D8E9E6
+2026-09-25 20:03:46 - {12} BDC8E6AF-D9BC-4379-A72A-E0C4E75DAE1C
+2026-09-25 20:03:46 - {13} 00720665-67EB-4A99-BAF7-D3C33A1C7CC9
+2026-09-25 20:03:46 - {14} 5B446ED1-E30B-4FAA-871A-3654ECA36080
+2026-09-25 20:03:46 - {15} C51711E7-B4BF-404A-BFB8-0A048EF1FFE4
+2026-09-25 20:03:46 - {16} F44C00EE-1F2C-4A00-AA09-1C9F3E0800A3
+2026-09-25 20:03:46 - {17} F36FF770-A7E1-42CF-9ED2-56F0F271F44C
+2026-09-25 20:03:46 - {18} 9E23D768-D2F3-4366-9FC3-3A7ABA864374
+2026-09-25 20:03:46 - {19} A19832B9-AC25-11D3-9A2D-0090273FC14D
+2026-09-25 20:03:46 - {20} 330D4706-F2A0-4E4F-A369-B66FA8D54385
+2026-09-25 20:03:46 - {21} E5DD1403-D622-C24E-8488-C71B17F5E802
+2026-09-25 20:03:46 - {22} 34D59603-1428-4429-A414-E6B3B5FD7DC1
+2026-09-25 20:03:46 - {23} 0E1AD94A-DCF4-11DB-9705-00E08161165F
+2026-09-25 20:03:46 - {24} 1ACED566-76ED-4218-BC81-767F1F977A89
+2026-09-25 20:03:46 - {25} E3161450-AD0F-11D9-9669-0800200C9A66
+2026-09-25 20:03:46 - {26} 09576E91-6D3F-11D2-8E39-00A0C969723B
+2026-09-25 20:03:46 - {27} 51DD8B21-AD8D-48E9-BC3F-24F46722C748
+2026-09-25 20:03:46 - Handle 1 - 948B8E98
+2026-09-25 20:03:46 - [1] State: 2
+2026-09-25 20:03:46 - [1] HW addr size: 6
+2026-09-25 20:03:46 - [1] CurrentAddress: XX:XX:XX:XX:XX:XX
+2026-09-25 20:03:46 - [1] PermanentAddress: XX:XX:XX:XX:XX:XX
+2026-09-25 20:03:46 - [1] IfType: 1
+2026-09-25 20:03:46 - [1] MacAddressChangeable: 1
+2026-09-25 20:03:46 - [1] MediaPresentSupported: 1
+2026-09-25 20:03:46 - [1] MediaPresent: 1
+2026-09-25 20:03:46 - {0} A19832B9-AC25-11D3-9A2D-0090273FC14D
+2026-09-25 20:03:46 - {1} 03C4E603-AC28-11D3-9A2D-0090273FC14D
+2026-09-25 20:03:46 - {2} 56EC3091-954C-11D2-8E3F-00A0C969723B
+2026-09-25 20:03:46 - {3} 09576E91-6D3F-11D2-8E39-00A0C969723B
+2026-09-25 20:03:46 - Handle 2 - 948A0A98
+2026-09-25 20:03:46 - [2] State: 2
+2026-09-25 20:03:46 - [2] HW addr size: 6
+2026-09-25 20:03:46 - [2] CurrentAddress: XX:XX:XX:XX:XX:XX
+2026-09-25 20:03:46 - [2] PermanentAddress: XX:XX:XX:XX:XX:XX
+2026-09-25 20:03:46 - [2] IfType: 1
+2026-09-25 20:03:46 - [2] MacAddressChangeable: 1
+2026-09-25 20:03:46 - [2] MediaPresentSupported: 1
+2026-09-25 20:03:46 - [2] MediaPresent: 1
+2026-09-25 20:03:46 - {0} A19832B9-AC25-11D3-9A2D-0090273FC14D
+2026-09-25 20:03:46 - {1} 03C4E603-AC28-11D3-9A2D-0090273FC14D
+2026-09-25 20:03:46 - {2} 56EC3091-954C-11D2-8E3F-00A0C969723B
+2026-09-25 20:03:46 - {3} 09576E91-6D3F-11D2-8E39-00A0C969723B
+2026-09-25 20:03:46 - =============================================
+2026-09-25 20:03:46 - MemTest86 V11.7 Free Build: 1000 (64-bit)
+2026-09-25 20:03:47 - =============================================
+2026-09-25 20:03:47 - SMBIOS BIOS INFO Vendor: "LENOVO", Version: "M1VKT75A", Release Date: "01/26/2024"
+2026-09-25 20:03:47 - SMBIOS SYSTEM INFO Manufacturer: "LENOVO", Product: "30D0S01H00", Version: "ThinkStation P330", S/N: "GESCHWAERZT", SKU: "", Family: ""
+2026-09-25 20:03:47 - SMBIOS: Found SMBIOS BaseboardInformation (pbLinAddr=0x9B8B10BE, FormattedLen=15, iTotalLen=119)
+2026-09-25 20:03:47 - SMBIOS BASEBOARD INFO Manufacturer: "LENOVO", Product: "314F", Version: "SDK0J40697 WIN 3305275055783", S/N: "", AssetTag: "", LocationInChassis: "Default string"
+2026-09-25 20:03:47 - EFI Specifications: 2.70
+2026-09-25 20:03:47 - Found blacklist file
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-F42C88C8" (BIOS: "", FLAGS: 1) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-F42386C8" (BIOS: "", FLAGS: 1) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-F4238CC8" (BIOS: "", FLAGS: 8) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-F4208DC8" (BIOS: "", FLAGS: 8) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-27ADBB7B4CEE8E61" (BIOS: "", FLAGS: 20) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-7BA5B2DFE22DDD8C" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-7BA5B2D9E42DDD94" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-AF89B6D9451A490B" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-CFF7D910A743CAAF" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-AA95B1DDAB278B95" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Mac-27AD2F918AE68F61" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "80AF" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z97MX-Gaming 5" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z170MX-Gaming 5" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z170X-Gaming 3" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z170X-Gaming 7" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z170X-Gaming GT" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z170X-UD3-CF" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z170-HD3P" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "990FXA-UD3" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "990FX Extreme3" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "970A-DS3P" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X99-Ultra Gaming-CF" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "M5A97 R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "M5A97 EVO R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "M5A99FX PRO R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "M5A99X EVO R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X99-A" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X99-A/USB 3.1" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X99-A II" (BIOS: "1701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X99-A" (BIOS: "1701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Sabertooth X99" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "SABERTOOTH 990FX R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "SABERTOOTH 990FX R3.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "SABERTOOTH 990FX/GEN3 R2.0" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "STRIX X99 GAMING" (BIOS: "1701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X99-DELUXE" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X99-DELUXE II" (BIOS: "1701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "RAMPAGE V EXTREME" (BIOS: "3701", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "RAMPAGE V EDITION 10" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "MAXIMUS VIII RANGER" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "P9X79 WS" (BIOS: "", FLAGS: 40) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "P9X79-E WS" (BIOS: "", FLAGS: 40) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z9PE-D8 WS" (BIOS: "", FLAGS: 40) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "Z10PE-D8 WS" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X9DRW" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X9DRW-3LN4F+/X9DRW-3TF+" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X9DR3-F" (BIOS: "", FLAGS: 40) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X9SRL-F" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X9DRD-iF" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X9SRA/X9SRA-3" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X9DRL-7F" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "151-BE-E097" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "131-HE-E095" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "131-HE-E095-KR" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "151-HE-E999-KR" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "PRIME B350-PLUS" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "PRIME X370-PRO" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "CROSSHAIR VI HERO" (BIOS: "1602", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "CROSSHAIR V FORMULA-Z" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "ROG STRIX X370-F GAMING" (BIOS: "4012", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "OEMSH Product" (BIOS: "", FLAGS: 8) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "OEMAL Product" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "OEMCT Product" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "OEMWY Product" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "LNVNB161216" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "GA-990FX-GAMING" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X399 SLI PLUS (MS-7B09)" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "X570 I AORUS PRO WIFI" (BIOS: "F32", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "MS-17EK" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "0F685W" (BIOS: "", FLAGS: 80) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "00V5FJ" (BIOS: "", FLAGS: 100) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "ProLiant DL325 Gen10" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "ProLiant DL385 Gen10" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "ProLiant DL385 Gen10 Plus" (BIOS: "", FLAGS: 4) to blacklist
+2026-09-25 20:03:47 - [BLACKLIST] Adding "06CDVY" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "Surface Book" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "Surface Book 2" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "Surface Pro" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "Surface Pro 7" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "Surface Pro" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "Surface Laptop 4" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "Surface Laptop" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "MACH-WX9-PCB" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "MACH-WX9" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "8873" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "0P4NHH" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "XPS 17 9710" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "XPS 15 9510" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "01V4T3" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "0VX936" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "H12DST-B" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "H12DSi-NT6" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "C3758D4I-4L" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "S5507QAD" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "WRX80D8-2T" (BIOS: "", FLAGS: 2) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] Adding "Coral_RTH" (BIOS: "", FLAGS: 10) to blacklist
+2026-09-25 20:03:48 - [BLACKLIST] 97 boards added to blacklist
+2026-09-25 20:03:48 - Console Control protocol workaround enabled
+2026-09-25 20:03:48 - Number of console modes: 8
+2026-09-25 20:03:48 - Mode 0: 80 x 25
+2026-09-25 20:03:48 - Mode 1: 80 x 50
+2026-09-25 20:03:48 - Mode 2: 100 x 31
+2026-09-25 20:03:48 - Mode 3: 480 x 113
+2026-09-25 20:03:48 - Mode 4: 128 x 40
+2026-09-25 20:03:48 - Mode 5: 0 x 0
+2026-09-25 20:03:48 - Mode 6: 0 x 0
+2026-09-25 20:03:48 - Mode 7: 80 x 24
+2026-09-25 20:03:48 - Console attribute: 15
+2026-09-25 20:03:48 - Initializing localization strings
+2026-09-25 20:03:48 - Language en-US is supported
+2026-09-25 20:03:48 - Language fr-FR is supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x00C1 (Not Found)
+2026-09-25 20:03:48 - Language it-IT is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x00C1 (Not Found)
+2026-09-25 20:03:48 - Language es-AR is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x00C1 (Not Found)
+2026-09-25 20:03:48 - Language pt-BR is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x00CD (Not Found)
+2026-09-25 20:03:48 - Language ca-ES is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x00C4 (Not Found)
+2026-09-25 20:03:48 - Language de-DE is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x00C1 (Not Found)
+2026-09-25 20:03:48 - Language cs-CZ is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x0104 (Not Found)
+2026-09-25 20:03:48 - Language pl-PL is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x0410 (Not Found)
+2026-09-25 20:03:48 - Language ru-RU is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x3041 (Not Found)
+2026-09-25 20:03:48 - Language ja-JP is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0x4E0F (Not Found)
+2026-09-25 20:03:48 - Language zh-CN is not supported
+2026-09-25 20:03:48 - GetGlyph failed for character 0xF944 (Not Found)
+2026-09-25 20:03:48 - Language zh-HK is not supported
+2026-09-25 20:03:48 - Font does not support all languages. Installing unicode font...
+2026-09-25 20:03:48 - InitFont - Font header version: 1.1
+2026-09-25 20:03:48 - InitFont - Number of narrow glyphs: 7110
+2026-09-25 20:03:48 - InitFont - Number of wide glyphs: 49976
+2026-09-25 20:03:48 - Language en-US is supported
+2026-09-25 20:03:48 - Language fr-FR is supported
+2026-09-25 20:03:48 - Language it-IT is supported
+2026-09-25 20:03:48 - Language es-AR is supported
+2026-09-25 20:03:48 - Language pt-BR is supported
+2026-09-25 20:03:48 - Language ca-ES is supported
+2026-09-25 20:03:48 - Language de-DE is supported
+2026-09-25 20:03:48 - Language cs-CZ is supported
+2026-09-25 20:03:48 - Language pl-PL is supported
+2026-09-25 20:03:48 - Language ru-RU is supported
+2026-09-25 20:03:48 - Language ja-JP is supported
+2026-09-25 20:03:49 - Language zh-CN is supported
+2026-09-25 20:03:49 - Language zh-HK is supported
+2026-09-25 20:03:49 - iMS support is NOT available
+2026-09-25 20:03:49 - Initializing screen for graphics
+2026-09-25 20:03:49 - Number of graphics modes: 7
+2026-09-25 20:03:49 - Mode 0: 3840 x 2160
+2026-09-25 20:03:49 - Mode 1: 640 x 480
+2026-09-25 20:03:49 - Mode 2: 800 x 600 [Current]
+2026-09-25 20:03:49 - Mode 3: 1024 x 768
+2026-09-25 20:03:49 - Mode 4: 1280 x 1024
+2026-09-25 20:03:49 - Mode 5: 1600 x 1200
+2026-09-25 20:03:49 - Mode 6: 1920 x 1440
+2026-09-25 20:03:49 - Getting CPUID
+2026-09-25 20:03:49 - Getting cache size
+2026-09-25 20:03:49 - get_cache_size - Vendor ID: GenuineIntel Brand ID: Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz
+2026-09-25 20:03:49 - L1 data cache: 32, 2, 8 [0x1C004121]
+2026-09-25 20:03:49 - L1d t2 linesize 64 linepart 1 ways 8 sets 64, size 32KB
+2026-09-25 20:03:49 - L1i t2 linesize 64 linepart 1 ways 8 sets 64, size 32KB
+2026-09-25 20:03:49 - L2u t2 linesize 64 linepart 1 ways 4 sets 1024, size 256KB
+2026-09-25 20:03:49 - L3u t16 linesize 64 linepart 1 ways 12 sets 16384, size 12288KB
+2026-09-25 20:03:49 - L0 cache: 0 KB (1)
+2026-09-25 20:03:49 - L0u t1 linesize 1 linepart 1 ways 1 sets 1, size 0KB
+2026-09-25 20:03:49 - L1 instruction cache size: 4 x 32KB
+2026-09-25 20:03:49 - L1 data cache size: 4 x 32KB
+2026-09-25 20:03:49 - L2 cache size: 4 x 256KB
+2026-09-25 20:03:49 - L3 cache size: 12288KB
+2026-09-25 20:03:49 - Measuring CPU/cache/mem speed
+2026-09-25 20:03:49 - cpuspeed - freq = 100000000
+2026-09-25 20:03:49 - cpuspeed - counter = 4106770008
+2026-09-25 20:03:49 - cpuspeed - tsc = 57065294270
+2026-09-25 20:03:49 - hpet_init - Found RSDP. Version: 2 
+2026-09-25 20:03:49 - hpet_init - Found XSDT. Entry Count: 27
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: FACP  Version: 6
+2026-09-25 20:03:49 - hpet_init - PM_TMR_BLK: 0x1808
+2026-09-25 20:03:49 - hpet_init - PM Timer value (1): 6608585
+2026-09-25 20:03:49 - hpet_init - PM Timer value (2): 6648569
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: APIC  Version: 4
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: FPDT  Version: 1
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: FIDT  Version: 1
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: MCFG  Version: 1
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: SSDT  Version: 1
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: SSDT  Version: 2
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: SLIC  Version: 1
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: MSDM  Version: 3
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: SSDT  Version: 2
+2026-09-25 20:03:49 - hpet_init - Found ACPI table: HPET  Version: 1
+2026-09-25 20:03:49 - hpet_init - HPET base address: 0xFED00000
+2026-09-25 20:03:49 - hpet_init - HPET gen cap: 0x27BC86B8086A701 (Period: 41666667fs)
+2026-09-25 20:03:49 - hpet_init - HPET gen cfg: 0x1
+2026-09-25 20:03:49 - hpet_init - main counter value (1): 362855897
+2026-09-25 20:03:49 - hpet_init - main counter value (2): 363111094
+2026-09-25 20:03:49 - cpuspeed_hpet - HPET counter start: 363382108, HPET counter end: 364582107
+2026-09-25 20:03:49 - cpuspeed_hpet - start TSC: 57951558642, end TSC: 58133857344 (difference: 182298702)
+2026-09-25 20:03:49 - cpu_cache_speed - (Attempt 1) clock cycle (ms): 3645974
+2026-09-25 20:03:49 - cpuspeed_hpet - HPET counter start: 365369439, HPET counter end: 366569438
+2026-09-25 20:03:49 - cpuspeed_hpet - start TSC: 58254928110, end TSC: 58437209262 (difference: 182281152)
+2026-09-25 20:03:49 - cpu_cache_speed - (Attempt 2) clock cycle (ms): 3645623
+2026-09-25 20:03:49 - cpuspeed_hpet - HPET counter start: 367347249, HPET counter end: 368547248
+2026-09-25 20:03:49 - cpuspeed_hpet - start TSC: 58556847270, end TSC: 58739120876 (difference: 182273606)
+2026-09-25 20:03:49 - cpu_cache_speed - (Attempt 3) clock cycle (ms): 3645472
+2026-09-25 20:03:49 - cpu_cache_speed - Using average of last 3 samples (3645472, 3645623, 3645974)
+2026-09-25 20:03:49 - cpu_cache_speed - CPU speed: 3645.6MHz
+2026-09-25 20:03:49 - cpu_cache_speed - measuring L1 cache speed at 0x94508000 (size: 32 KB, iter: 312500)
+2026-09-25 20:03:49 - memspeed - elapsed time = 46 ms
+2026-09-25 20:03:49 - cpu_cache_speed - L1 cache speed: 214076 MB/s
+2026-09-25 20:03:50 - cpu_cache_speed - measuring L2 cache speed at 0x944D0000 (size: 256 KB, iter: 39062)
+2026-09-25 20:03:50 - memspeed - elapsed time = 106 ms
+2026-09-25 20:03:50 - cpu_cache_speed - L2 cache speed: 93748 MB/s
+2026-09-25 20:03:50 - cpu_cache_speed - measuring L3 cache speed at 0x930D6000 (size: 12288 KB, iter: 813)
+2026-09-25 20:03:50 - memspeed - elapsed time = 212 ms
+2026-09-25 20:03:50 - cpu_cache_speed - L3 cache speed: 47009 MB/s
+2026-09-25 20:03:50 - get_mem_speed - measuring mem speed at 0x89AE6000 (size: 100864 KB, iter: 49)
+2026-09-25 20:03:50 - memspeed - elapsed time = 166 ms
+2026-09-25 20:03:50 - get_mem_speed - mem speed: 21202 MB/s
+2026-09-25 20:03:50 - memory latency - allocate memory
+2026-09-25 20:03:50 - memory latency - randomize range
+2026-09-25 20:03:50 - memory latency - build linked list
+2026-09-25 20:03:50 - memory latency - start test
+2026-09-25 20:03:51 - memory latency - test completed (loops=11, rpl=2097152)
+2026-09-25 20:03:51 - cpu_cache_speed - Memory latency: 23.061 ns
+2026-09-25 20:03:51 - Retrieving CPU MSR data
+2026-09-25 20:03:51 - GetIntelArchitectureSpecificMSRInfo - CPU Intel(R) Core(TM) i7-9700K CPU @ 3.60GHz:
+  Family:   0x06
+  Model:    0x9E
+  Stepping: 0xD
+2026-09-25 20:03:51 - GetIntelArchitectureSpecificMSRInfo - Nehalem et al detected
+2026-09-25 20:03:51 - GetKabyLakeFamilyMSRInfo_Static - Get MSR info
+2026-09-25 20:03:51 - MSR[0xCE] = 08080838F1012400
+2026-09-25 20:03:51 - MSR[0x1A2] = 0000000000640E00
+2026-09-25 20:03:51 - MSR[0x1AD] = 2E2E2E2F2F303031
+2026-09-25 20:03:51 - IsIntelTurboSupported - CPUID[0x6][EAX] = 000027F7
+2026-09-25 20:03:51 - DisableTurboMode - MSR[1A0] = 0000000000850089
+2026-09-25 20:03:51 - DisableTurboMode - New MSR[1A0] = 0000004000850089
+2026-09-25 20:03:51 - GetIntelArchitectureSpecificMSRInfo - Turbo disabled
+2026-09-25 20:03:51 - IsIntelPerfMonSupported - CPUID[0xA][EDX] = 00000603
+2026-09-25 20:03:51 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - CPUID[0xA][EDX] = 00000603
+2026-09-25 20:03:51 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x38F] = 00000000000000FF
+2026-09-25 20:03:51 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x38D] = 0000000000000000
+2026-09-25 20:03:51 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x199] = 0000000000002400
+2026-09-25 20:03:51 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x198] = 000020B100002400
+2026-09-25 20:03:51 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - high perf counter freq = 3645689000
+2026-09-25 20:03:52 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - time in ns = 546726449
+2026-09-25 20:03:52 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - FreqCore in KHz = 3637212, FreqRef in KHz = 3645688, Ratio = 99
+2026-09-25 20:03:52 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - CPUID[0xA][EDX] = 00000603
+2026-09-25 20:03:52 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x38F] = 00000000000000FF
+2026-09-25 20:03:52 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x38D] = 0000000000000000
+2026-09-25 20:03:52 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x199] = 0000000000002400
+2026-09-25 20:03:52 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x198] = 000020B200002400
+2026-09-25 20:03:52 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - high perf counter freq = 3645689000
+2026-09-25 20:03:53 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - time in ns = 546711147
+2026-09-25 20:03:53 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - FreqCore in KHz = 3637212, FreqRef in KHz = 3645688, Ratio = 99
+2026-09-25 20:03:53 - GetIntelArchitectureSpecificMSRInfo - MaxRatio = 99
+2026-09-25 20:03:53 - GetIntelArchitectureSpecificMSRInfo - Mult = 3564
+2026-09-25 20:03:53 - GetIntelArchitectureSpecificMSRInfo - raw_freq_cpu = 3645684
+2026-09-25 20:03:53 - EnableTurboMode - MSR[1A0] = 0000004000850089
+2026-09-25 20:03:53 - EnableTurboMode - New MSR[1A0] = 0000000000850089
+2026-09-25 20:03:53 - EnableTurboMode - MSR[0x198] = 000020BC00002400 (Current multiplier: 36)
+2026-09-25 20:03:53 - EnableTurboMode - MSR[0x199] = 0000000000002400 (Target multiplier: 36, Max1CTurbo: 49)
+2026-09-25 20:03:53 - EnableTurboMode - Setting MSR[0x199] to 0000000000003100
+2026-09-25 20:03:53 - EnableTurboMode - New MSR[0x199] = 0000000000003100 (Target multiplier: 49)
+2026-09-25 20:03:53 - GetIntelArchitectureSpecificMSRInfo - TargetRatio = 133
+2026-09-25 20:03:53 - IsIntelPerfMonSupported - CPUID[0xA][EDX] = 00000603
+2026-09-25 20:03:53 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - CPUID[0xA][EDX] = 00000603
+2026-09-25 20:03:53 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x38F] = 00000000000000FF
+2026-09-25 20:03:53 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x38D] = 0000000000000000
+2026-09-25 20:03:53 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x199] = 0000000000003100
+2026-09-25 20:03:53 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - MSR[0x198] = 0000295700002E00
+2026-09-25 20:03:53 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - high perf counter freq = 3645689000
+2026-09-25 20:03:54 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - time in ns = 427429017
+2026-09-25 20:03:54 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - FreqCore in KHz = 4647549, FreqRef in KHz = 3645688, Ratio = 127
+2026-09-25 20:03:56 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - time in ns = 428552188
+2026-09-25 20:03:56 - GetIntelCPUMaxSpeed_CPU_CLK_UNHALTED - FreqCore in KHz = 4647549, FreqRef in KHz = 3645689, Ratio = 127
+2026-09-25 20:03:56 - GetIntelArchitectureSpecificMSRInfo - MaxTurboRatio = 127
+2026-09-25 20:03:56 - GetIntelArchitectureSpecificMSRInfo - TurboMult = 4572
+2026-09-25 20:03:56 - GetIntelArchitectureSpecificMSRInfo - new TurboMult = 4652
+2026-09-25 20:03:56 - GetIntelArchitectureSpecificMSRInfo - CPUSpeedTurbo = 4711033
+2026-09-25 20:03:56 - GetIntelArchitectureSpecificMSRInfo - CPUSpeedTurboTheoreticalMax = 4962181
+2026-09-25 20:03:56 - GetIntelArchitectureSpecificMSRInfo - Freq: 3645684KHz (Ratio: 3600, ExtClk: 101269KHz), Turbo: 4711033KHz, (Ratio: 4652, ExtClk: 0KHz) (Theoretical max: 4962181KHz)
+2026-09-25 20:03:56 - Getting memory size
+2026-09-25 20:03:56 - Memory map buffer size: 2160
+2026-09-25 20:03:56 - Memory map:
+ Size: 2160
+ Key: 1629
+ DescSize: 48
+ DescVer: 1
+2026-09-25 20:03:56 - 0x000000000000 - 0x00000009EFFF (636KB) {Free Memory}
+2026-09-25 20:03:56 - 0x00000009F000 - 0x00000009FFFF (4KB) {Reserved Memory}
+2026-09-25 20:03:56 - 0x000000100000 - 0x0000007FFFFF (7MB) {Free Memory}
+2026-09-25 20:03:56 - 0x000000800000 - 0x0000008FFFFF (1024KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x000000900000 - 0x0000823DAFFF (2074MB) {Free Memory}
+2026-09-25 20:03:56 - 0x0000823DB000 - 0x00008241AFFF (256KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x00008241B000 - 0x00008FD65FFF (217MB) {Free Memory}
+2026-09-25 20:03:56 - 0x00008FD66000 - 0x00008FEF1FFF (1584KB) {Loader Code}
+2026-09-25 20:03:56 - 0x00008FEF2000 - 0x0000901F3FFF (3MB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x0000901F4000 - 0x00009020EFFF (108KB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x00009020F000 - 0x00009023AFFF (176KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x00009023B000 - 0x00009023CFFF (8KB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x00009023D000 - 0x0000922B8FFF (32MB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x0000922B9000 - 0x0000922C0FFF (32KB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x0000922C1000 - 0x0000922D0FFF (64KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x0000922D1000 - 0x0000922F5FFF (148KB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x0000922F6000 - 0x00009231AFFF (148KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x00009231B000 - 0x000092331FFF (92KB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x000092332000 - 0x000092359FFF (160KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x00009235A000 - 0x000092391FFF (224KB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x000092392000 - 0x0000923A1FFF (64KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x0000923A2000 - 0x0000923A3FFF (8KB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x0000923A4000 - 0x0000923BDFFF (104KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x0000923BE000 - 0x0000923DAFFF (116KB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x0000923DB000 - 0x000093CD5FFF (24MB) {Free Memory}
+2026-09-25 20:03:56 - 0x000093CD6000 - 0x000098A1FFFF (77MB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x000098A20000 - 0x000098CA2FFF (2MB) {Free Memory}
+2026-09-25 20:03:56 - 0x000098CA3000 - 0x000099607FFF (9MB) {Boot Services Code}
+2026-09-25 20:03:56 - 0x000099608000 - 0x00009B0F9FFF (26MB) {Reserved Memory}
+2026-09-25 20:03:56 - 0x00009B0FA000 - 0x00009B1AFFFF (728KB) {ACPI Tables}
+2026-09-25 20:03:56 - 0x00009B1B0000 - 0x00009B265FFF (728KB) {ACPI Non-volatile}
+2026-09-25 20:03:56 - 0x00009B266000 - 0x00009BB2FFFF (8MB) {Runtime Services Data}
+2026-09-25 20:03:56 - 0x00009BB30000 - 0x00009BC0EFFF (892KB) {Runtime Services Code}
+2026-09-25 20:03:56 - 0x00009BC0F000 - 0x00009BC0FFFF (4KB) {Boot Services Data}
+2026-09-25 20:03:56 - 0x000100000000 - 0x00085C7FFFFF (30152MB) {Free Memory}
+2026-09-25 20:03:56 - 0x0000000A0000 - 0x0000000FFFFF (384KB) {Reserved Memory}
+2026-09-25 20:03:56 - 0x00009BC10000 - 0x00009BEFFFFF (2MB) {Reserved Memory}
+2026-09-25 20:03:56 - 0x00009BF00000 - 0x00009BFFFFFF (1024KB) {Reserved Memory}
+2026-09-25 20:03:56 - 0x00009C000000 - 0x00009F7FFFFF (56MB) {Reserved Memory}
+2026-09-25 20:03:56 - 0x0000F0000000 - 0x0000F7FFFFFF (128MB) {OS Memory-mapped IO}
+2026-09-25 20:03:56 - 0x0000FE000000 - 0x0000FE010FFF (68KB) {OS Memory-mapped IO}
+2026-09-25 20:03:56 - 0x0000FEC00000 - 0x0000FEC00FFF (4KB) {OS Memory-mapped IO}
+2026-09-25 20:03:56 - 0x0000FED00000 - 0x0000FED03FFF (16KB) {OS Memory-mapped IO}
+2026-09-25 20:03:56 - 0x0000FEE00000 - 0x0000FEE00FFF (4KB) {OS Memory-mapped IO}
+2026-09-25 20:03:56 - 0x0000FF000000 - 0x0000FFFFFFFF (16MB) {OS Memory-mapped IO}
+2026-09-25 20:03:56 - 
+2026-09-25 20:03:56 - Available Memory: 0x7EDF43000 (31GB)
+2026-09-25 20:03:56 - Reserved Memory: 0x170D4000 (368MB)
+2026-09-25 20:03:56 - mem_size - Number of entries: 45
+2026-09-25 20:03:56 - mem_size - Max address: 0x85C800000
+2026-09-25 20:03:56 - mem_size - Total memory size (34200383488 bytes)
+2026-09-25 20:03:56 - Successfully located the PI MpService protocol.
+2026-09-25 20:03:56 - BSP is Proc 0
+2026-09-25 20:03:56 - This platform has 8 logical processors of which 8 are enabled.
+2026-09-25 20:03:56 -  ProcID   Enabled   Type   Status   Pkg   Core  Thread  Hyperthread?
+2026-09-25 20:03:56 - --------  --------  ----  -------- -----  ----  ------  ------------
+2026-09-25 20:03:57 - Get Proc Info Proc #0
+2026-09-25 20:03:57 - 00000000      Y      BSP  00000007     0     0      0      N
+2026-09-25 20:03:57 - Get Proc Info Proc #1
+2026-09-25 20:03:57 - 00000002      Y       AP  00000006     0     1      0      N
+2026-09-25 20:03:57 - Get Proc Info Proc #2
+2026-09-25 20:03:57 - 00000004      Y       AP  00000006     0     2      0      N
+2026-09-25 20:03:57 - Get Proc Info Proc #3
+2026-09-25 20:03:57 - 00000006      Y       AP  00000006     0     3      0      N
+2026-09-25 20:03:57 - Get Proc Info Proc #4
+2026-09-25 20:03:57 - 00000008      Y       AP  00000006     0     4      0      N
+2026-09-25 20:03:57 - Get Proc Info Proc #5
+2026-09-25 20:03:57 - 0000000A      Y       AP  00000006     0     5      0      N
+2026-09-25 20:03:57 - Get Proc Info Proc #6
+2026-09-25 20:03:57 - 0000000C      Y       AP  00000006     0     6      0      N
+2026-09-25 20:03:57 - Get Proc Info Proc #7
+2026-09-25 20:03:57 - 0000000E      Y       AP  00000006     0     7      0      N
+2026-09-25 20:03:57 - Package    ProcNum
+2026-09-25 20:03:57 -       0          0
+2026-09-25 20:03:57 - This platform has 8 logical processors of which 8 are enabled.
+2026-09-25 20:03:57 - Number of hyperthreads detected: 0 (Total threads: 8)
+2026-09-25 20:03:57 - Disabling all hyperthreads
+2026-09-25 20:03:57 - Testing MP support
+2026-09-25 20:03:57 - MPSupportTestMPServices - AP dispatch test
+2026-09-25 20:03:57 - MPSupportTestMPServices - Starting AP#1
+2026-09-25 20:03:57 - MPSupportTestMPServices - Starting AP#2
+2026-09-25 20:03:57 - MPSupportTestMPServices - Starting AP#3
+2026-09-25 20:03:57 - MPSupportTestMPServices - Starting AP#4
+2026-09-25 20:03:57 - MPSupportTestMPServices - Starting AP#5
+2026-09-25 20:03:57 - MPSupportTestMPServices - Starting AP#6
+2026-09-25 20:03:57 - MPSupportTestMPServices - Starting AP#7
+2026-09-25 20:03:57 - MPSupportTestMPServices - Waiting for AP's to complete execution
+2026-09-25 20:03:58 - MPSupportTestMPServices - CPU #1 finished execution
+2026-09-25 20:03:58 - MPSupportTestMPServices - CPU #2 finished execution
+2026-09-25 20:03:58 - MPSupportTestMPServices - CPU #3 finished execution
+2026-09-25 20:03:58 - MPSupportTestMPServices - CPU #4 finished execution
+2026-09-25 20:03:58 - MPSupportTestMPServices - CPU #5 finished execution
+2026-09-25 20:03:58 - MPSupportTestMPServices - CPU #6 finished execution
+2026-09-25 20:03:58 - MPSupportTestMPServices - CPU #7 finished execution
+2026-09-25 20:03:58 - MPSupportTestMPServices - AP dispatch test complete
+2026-09-25 20:03:58 - MP test passed. Setting default CPU mode to PARALLEL
+2026-09-25 20:03:58 - Getting memory controller info
+2026-09-25 20:03:58 - find_mem_controller - found Intel Coffee Lake (8086:3E30) at 0-0-0
+2026-09-25 20:03:58 - Intel Coffee Lake chipset init
+2026-09-25 20:03:58 - MCHBAR_LO=FED10001
+2026-09-25 20:03:58 - MCHBAR_HI=00000000
+2026-09-25 20:03:58 - MCHBAR=00000000FED10000
+2026-09-25 20:03:58 - CAPID0_A=620120D1 (ECC capable: no)
+2026-09-25 20:03:58 - CAPID0_B=84E400C8
+2026-09-25 20:03:58 - CAPID0_C=0002C000
+2026-09-25 20:03:58 - TOLUD=9F800001
+2026-09-25 20:03:58 - TOM=0000000800000001
+2026-09-25 20:03:58 - tolud=9F800000 tom=800000000
+2026-09-25 20:03:58 - MAD_INTER_CH=00010000
+2026-09-25 20:03:58 - Ch S size=17179869184
+2026-09-25 20:03:58 - Ch L map=0
+2026-09-25 20:03:58 - DDR Type 0
+2026-09-25 20:03:58 - CHANNEL_HASH=120C3200
+2026-09-25 20:03:58 - CHANNEL_EHASH=00000000
+2026-09-25 20:03:58 - MAD_INTRA_CH0=00000111
+2026-09-25 20:03:58 - MAD_DIMM_CH0=00000410
+2026-09-25 20:03:58 - Ch0 DIMM L size=17179869184
+2026-09-25 20:03:58 - Ch0 DIMM L ranks=2
+2026-09-25 20:03:58 - Ch0 DIMM L width=x8
+2026-09-25 20:03:58 - Ch0 DIMM S size=0
+2026-09-25 20:03:58 - Ch0 DIMM S ranks=1
+2026-09-25 20:03:58 - Ch0 DIMM S width=x8
+2026-09-25 20:03:58 - Ch0 DIMM L map=1
+2026-09-25 20:03:58 - MAD_INTRA_CH1=00000111
+2026-09-25 20:03:58 - MAD_DIMM_CH1=00000410
+2026-09-25 20:03:58 - Ch1 DIMM L size=17179869184
+2026-09-25 20:03:58 - Ch1 DIMM L ranks=2
+2026-09-25 20:03:58 - Ch1 DIMM L width=x8
+2026-09-25 20:03:58 - Ch1 DIMM S size=0
+2026-09-25 20:03:58 - Ch1 DIMM S ranks=1
+2026-09-25 20:03:58 - Ch1 DIMM S width=x8
+2026-09-25 20:03:58 - Ch1 DIMM L map=1
+2026-09-25 20:03:58 - total size=34359738368
+2026-09-25 20:03:58 - find_mem_controller - Intel Coffee Lake (8086:3E30) at 0-0-0
+2026-09-25 20:03:58 - find_mem_controller - Intel Coffee Lake (Ch mode: 2, ECC mode: {detect: no, correct: no, scrub: no, chipkill: no, IBECC: no})
+2026-09-25 20:03:58 - ECC polling disabled
+2026-09-25 20:03:58 - Applying configurations
+2026-09-25 20:03:58 - [CONFIG] This platform has 8 logical processors of which 8 are enabled.
+2026-09-25 20:03:58 - [CONFIG] ECCPOLL cannot be enabled as ECC is not available
+2026-09-25 20:03:58 - Applying configurations complete
+2026-09-25 20:03:58 - Getting memory SPD info
+2026-09-25 20:03:58 - Attempting to enable any disabled SMBus controllers...
+2026-09-25 20:03:59 - Attempting to enable SMBUS:
+2026-09-25 20:03:59 - Searching PCI for SMBus Controller
+2026-09-25 20:03:59 - {00:1F:04} SMBus Configuration Registers:
+2026-09-25 20:03:59 - 00: A3238086 02800003 0C050010 00000000
+2026-09-25 20:03:59 - 10: B1238004 00000000 00000000 00000000
+2026-09-25 20:03:59 - 20: 0000EFA1 00000000 00000000 314F17AA
+2026-09-25 20:03:59 - 30: 00000000 00000000 00000000 000001FF
+2026-09-25 20:03:59 - 40: 00000011 00000000 00000000 00000000
+2026-09-25 20:03:59 - 50: 00000401 00000101 00000000 00000000
+2026-09-25 20:03:59 - 60: 00050504 0A0A0000 00000000 00000000
+2026-09-25 20:03:59 - 70: 00000000 00000000 00000000 00000000
+2026-09-25 20:03:59 - 80: 00000024 00000000 00000000 00000000
+2026-09-25 20:03:59 - 90: 01210000 00000C00 01200017 00000C00
+2026-09-25 20:03:59 - A0: 00000000 00000000 00000000 00000000
+2026-09-25 20:03:59 - B0: 00000000 00000000 00000000 00000000
+2026-09-25 20:03:59 - C0: 00000000 00000000 00000000 00000000
+2026-09-25 20:03:59 - D0: 00000000 00000000 00000000 00000000
+2026-09-25 20:03:59 - E0: 00000000 00000000 00000000 00000000
+2026-09-25 20:03:59 - F0: 00000000 00000000 01120FB5 00000000
+2026-09-25 20:03:59 -  Found SMBus device:  VID:8086 DID:A323 Bus:00 Dev:1F Fun:04 IO Add:EFA0 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 [Intel Cannon Lake PCH SMBus Controller]
+2026-09-25 20:03:59 - Finished searching PCI for SMBus Controller
+2026-09-25 20:03:59 - Found 1 SMBus controllers
+2026-09-25 20:03:59 - [Intel Cannon Lake PCH SMBus Controller Bus:00 Dev:1F Fun:04 Add:EFA0] Looking for SPD
+2026-09-25 20:03:59 - CMD: 02800003
+2026-09-25 20:03:59 - HCFG: 00000011
+2026-09-25 20:03:59 - Expanding SPD info array (0 => 16)
+2026-09-25 20:03:59 - MemoryInfo(0x944EF018, 121408 bytes)
+2026-09-25 20:03:59 - Raw SPD bytes for DIMM#0 (Channel -1, Slot -1):
+2026-09-25 20:03:59 - 23 11 0C 02 85 21 00 08 00 60 00 03 09 03 00 00 
+2026-09-25 20:03:59 - 00 00 06 0D F8 3F 00 00 6E 6E 6E 11 00 6E F0 0A 
+2026-09-25 20:03:59 - 20 08 00 05 00 A8 18 28 28 00 78 00 14 3C 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 15 2B 16 36 
+2026-09-25 20:03:59 - 0B 2B 0C 36 00 00 36 15 2B 0C 2C 16 2B 0C 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 9C 00 00 00 00 00 E7 00 82 45 
+2026-09-25 20:03:59 - 11 11 21 01 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 DF 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 80 CE 02 20 10 36 9F E8 5E 4D 33 37 38 41 32 4B 
+2026-09-25 20:03:59 - 34 33 44 42 31 2D 43 54 44 20 20 20 20 00 80 CE 
+2026-09-25 20:03:59 - 00 53 32 4B 4E 41 49 30 06 00 01 00 01 00 00 00 
+2026-09-25 20:03:59 - 01 01 01 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - Module Manufacturer's Specific Data raw bytes:
+2026-09-25 20:03:59 - 53 32 4B 4E 41 49 30 06 00 01 00 01 00 00 00 01 
+2026-09-25 20:03:59 - 01 01 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:03:59 - DIMM#0 (Channel -1, Slot -1) serial number: MODUL-A
+2026-09-25 20:04:00 - Raw SPD bytes for DIMM#1 (Channel -1, Slot -1):
+2026-09-25 20:04:00 - 23 11 0C 02 85 21 00 08 00 60 00 03 09 03 00 00 
+2026-09-25 20:04:00 - 00 00 06 0D F8 3F 00 00 6E 6E 6E 11 00 6E F0 0A 
+2026-09-25 20:04:00 - 20 08 00 05 00 A8 18 28 28 00 78 00 14 3C 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 15 2B 16 36 
+2026-09-25 20:04:00 - 0B 2B 0C 36 00 00 36 15 2B 0C 2C 16 2B 0C 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 9C 00 00 00 00 00 E7 00 82 45 
+2026-09-25 20:04:00 - 11 11 21 01 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 74 DF 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 80 CE 02 20 10 36 9F E5 18 4D 33 37 38 41 32 4B 
+2026-09-25 20:04:00 - 34 33 44 42 31 2D 43 54 44 20 20 20 20 00 80 CE 
+2026-09-25 20:04:00 - 00 53 32 4B 4E 41 49 30 06 00 01 00 01 00 00 00 
+2026-09-25 20:04:00 - 01 01 01 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - Module Manufacturer's Specific Data raw bytes:
+2026-09-25 20:04:00 - 53 32 4B 4E 41 49 30 06 00 01 00 01 00 00 00 01 
+2026-09-25 20:04:00 - 01 01 00 00 00 00 00 00 00 00 00 00 00 
+2026-09-25 20:04:00 - DIMM#1 (Channel -1, Slot -1) serial number: MODUL-B
+2026-09-25 20:04:00 - Enumerating PCI bus...
+2026-09-25 20:04:00 - Scanning PCI for devices:
+2026-09-25 20:04:00 -  VID:8086 DID:3E30 Bus:00 Dev:00 Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:0D HeaderType:00 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:3E98 Bus:00 Dev:02 Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:02 HeaderType:00 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:1911 Bus:00 Dev:08 Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:00 HeaderType:00 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A36D Bus:00 Dev:14 Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:80 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A36F Bus:00 Dev:14 Fun:02 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:00 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A368 Bus:00 Dev:15 Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:80 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A369 Bus:00 Dev:15 Fun:01 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:80 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A360 Bus:00 Dev:16 Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:80 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A363 Bus:00 Dev:16 Fun:03 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:80 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A352 Bus:00 Dev:17 Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:00 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A32C Bus:00 Dev:1B Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:F0 HeaderType:81 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A328 Bus:00 Dev:1E Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:80 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A309 Bus:00 Dev:1F Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:80 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:A348 Bus:00 Dev:1F Fun:03 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:00 [Intel Unknown]
+2026-09-25 20:04:00 - {00:1F:04} SMBus Configuration Registers:
+2026-09-25 20:04:00 - 00: A3238086 02800003 0C050010 00000000
+2026-09-25 20:04:00 - 10: B1238004 00000000 00000000 00000000
+2026-09-25 20:04:00 - 20: 0000EFA1 00000000 00000000 314F17AA
+2026-09-25 20:04:00 - 30: 00000000 00000000 00000000 000001FF
+2026-09-25 20:04:00 - 40: 00000011 00000000 00000000 00000000
+2026-09-25 20:04:00 - 50: 00000401 00000101 00000000 00000000
+2026-09-25 20:04:00 - 60: 00050504 0A0A0000 00000000 00000000
+2026-09-25 20:04:00 - 70: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:00 - 80: 00000024 00000000 00000000 00000000
+2026-09-25 20:04:00 - 90: 01210000 00000C00 01200017 00000C00
+2026-09-25 20:04:00 - A0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:00 - B0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:00 - C0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:00 - D0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:00 - E0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:00 - F0: 00000000 00000000 01120FB5 00000000
+2026-09-25 20:04:00 -  VID:8086 DID:A323 Bus:00 Dev:1F Fun:04 IO Add:EFA0 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:00 [Intel Cannon Lake PCH SMBus Controller]
+2026-09-25 20:04:00 -  VID:8086 DID:A324 Bus:00 Dev:1F Fun:05 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:00 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:8086 DID:15BB Bus:00 Dev:1F Fun:06 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:10 HeaderType:00 [Intel Unknown]
+2026-09-25 20:04:00 -  VID:15B7 DID:5006 Bus:01 Dev:00 Fun:00 IO Add:0000 IO (2) Add:0000 MMIO Add:0 PCI Add:{00:00:00:0000} Rev:00 HeaderType:00 [Unknown Unknown]
+2026-09-25 20:04:01 - Finished searching PCI for SMBus Controller
+2026-09-25 20:04:01 - Getting memory TSOD info
+2026-09-25 20:04:01 - Attempting to enable any disabled TSOD controllers...
+2026-09-25 20:04:01 - Attempting to enable SMBUS:
+2026-09-25 20:04:01 - Searching PCI for TSOD Controller
+2026-09-25 20:04:01 - {00:1F:04} SMBus Configuration Registers:
+2026-09-25 20:04:01 - 00: A3238086 02800003 0C050010 00000000
+2026-09-25 20:04:01 - 10: B1238004 00000000 00000000 00000000
+2026-09-25 20:04:01 - 20: 0000EFA1 00000000 00000000 314F17AA
+2026-09-25 20:04:01 - 30: 00000000 00000000 00000000 000001FF
+2026-09-25 20:04:01 - 40: 00000011 00000000 00000000 00000000
+2026-09-25 20:04:01 - 50: 00000401 00000101 00000000 00000000
+2026-09-25 20:04:01 - 60: 00050504 0A0A0000 00000000 00000000
+2026-09-25 20:04:01 - 70: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:01 - 80: 00000024 00000000 00000000 00000000
+2026-09-25 20:04:01 - 90: 01210000 00000C00 01200017 00000C00
+2026-09-25 20:04:01 - A0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:01 - B0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:01 - C0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:01 - D0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:01 - E0: 00000000 00000000 00000000 00000000
+2026-09-25 20:04:01 - F0: 00000000 00000000 01120FB5 00000000
+2026-09-25 20:04:01 - Finished searching PCI for SMBus Controller
+2026-09-25 20:04:01 - Could not find TSOD controller.
+2026-09-25 20:04:01 - Getting memory SMBIOS info
+2026-09-25 20:04:01 - Getting SMBIOS Physical Memory Array info...
+2026-09-25 20:04:01 - Found 1 Physical Memory Arrays
+2026-09-25 20:04:01 - DEBUG: Get SMB phys mem arr Struct 0
+2026-09-25 20:04:01 - DEBUG: Get SMB phys mem arr Struct Get strings (FormattedLen=23, iTotalLen=19)
+2026-09-25 20:04:01 - DEBUG: Get SMB phys mem arr Struct end
+2026-09-25 20:04:01 - [Slot 0] Handle: 59, Location: 3, Use: 3, MemoryErrorCorrection: 3, MaximumCapacity: 67108864, MemoryErrorInformationHandle: 65534, NumberOfMemoryDevices: 4, ExtendedMaximumCapacity: 0
+2026-09-25 20:04:01 - Getting SMBIOS Memory Device info...
+2026-09-25 20:04:01 - Found 4 Memory Devices
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct 0
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct Get strings (FormattedLen=40, iTotalLen=4A)
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: String area len=34
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: parsing v2.3+ strings
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: parsing v3.2+ strings
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct end
+2026-09-25 20:04:01 - [Slot 0] Handle: 60, MemoryArrayHandle: 59, TotalWidth: 0, DataWidth: 0, Size: 0, FormFactor: 2, DeviceSet: 0, MemoryType: 2, Speed: 0, Attributes: 0, ExtendedSize: 0, ConfiguredMemoryClockSpeed: 0, MinimumVoltage: 0, MaximumVoltage: 0, ConfiguredVoltage: 0
+2026-09-25 20:04:01 - [Slot 0] DeviceLocator: ChannelA-DIMM0, BankLocator: BANK 0, Manufacturer: , S/N: , AssetTag: , PartNumber: 
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct 1
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct Get strings (FormattedLen=40, iTotalLen=70)
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: String area len=72
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: parsing v2.3+ strings
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: parsing v3.2+ strings
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct end
+2026-09-25 20:04:01 - [Slot 1] Handle: 61, MemoryArrayHandle: 59, TotalWidth: 64, DataWidth: 64, Size: 16384, FormFactor: 9, DeviceSet: 0, MemoryType: 26, Speed: 2667, Attributes: 2, ExtendedSize: 0, ConfiguredMemoryClockSpeed: 2666, MinimumVoltage: 1200, MaximumVoltage: 1200, ConfiguredVoltage: 1200
+2026-09-25 20:04:01 - [Slot 1] DeviceLocator: ChannelA-DIMM1, BankLocator: BANK 1, Manufacturer: Samsung, S/N: MODUL-A, AssetTag: 9876543210, PartNumber: M378A2K43DB1-CTD
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct 2
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct Get strings (FormattedLen=40, iTotalLen=4A)
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: String area len=34
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: parsing v2.3+ strings
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: parsing v3.2+ strings
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct end
+2026-09-25 20:04:01 - [Slot 2] Handle: 62, MemoryArrayHandle: 59, TotalWidth: 0, DataWidth: 0, Size: 0, FormFactor: 2, DeviceSet: 0, MemoryType: 2, Speed: 0, Attributes: 0, ExtendedSize: 0, ConfiguredMemoryClockSpeed: 0, MinimumVoltage: 0, MaximumVoltage: 0, ConfiguredVoltage: 0
+2026-09-25 20:04:01 - [Slot 2] DeviceLocator: ChannelB-DIMM0, BankLocator: BANK 2, Manufacturer: , S/N: , AssetTag: , PartNumber: 
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct 3
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct Get strings (FormattedLen=40, iTotalLen=70)
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: String area len=72
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: parsing v2.3+ strings
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct: parsing v3.2+ strings
+2026-09-25 20:04:01 - DEBUG: Get SMB mem device Struct end
+2026-09-25 20:04:01 - [Slot 3] Handle: 63, MemoryArrayHandle: 59, TotalWidth: 64, DataWidth: 64, Size: 16384, FormFactor: 9, DeviceSet: 0, MemoryType: 26, Speed: 2667, Attributes: 2, ExtendedSize: 0, ConfiguredMemoryClockSpeed: 2666, MinimumVoltage: 1200, MaximumVoltage: 1200, ConfiguredVoltage: 1200
+2026-09-25 20:04:01 - [Slot 3] DeviceLocator: ChannelB-DIMM1, BankLocator: BANK 3, Manufacturer: Samsung, S/N: MODUL-B, AssetTag: 9876543210, PartNumber: M378A2K43DB1-CTD
+2026-09-25 20:04:01 - Number of non-empty SMBIOS memory devices found: 2
+2026-09-25 20:04:01 - Number of SMBIOS memory devices per slot: 1
+2026-09-25 20:04:01 - [SPD 0] Comparing SMBIOS S/N (MODUL-A) with SPD S/N (MODUL-A)
+2026-09-25 20:04:01 - [SPD 0] SMBIOS S/N = MODUL-A
+2026-09-25 20:04:01 - [SPD 0] Found match with SMBIOS in slot 1
+2026-09-25 20:04:01 - [SPD 1] Comparing SMBIOS S/N (MODUL-B) with SPD S/N (MODUL-B)
+2026-09-25 20:04:01 - [SPD 1] SMBIOS S/N = MODUL-B
+2026-09-25 20:04:01 - [SPD 1] Found match with SMBIOS in slot 3
+2026-09-25 20:04:01 - Console size = 80 x 25
+2026-09-25 20:04:01 - Checking for graphics mode support
+2026-09-25 20:04:01 - Graphics mode available
+2026-09-25 20:04:01 - Enabling graphics mode
+2026-09-25 20:04:02 - Get screen size
+2026-09-25 20:04:02 - Current screen size: 800 x 600
+2026-09-25 20:04:02 - Screen resolution is too low (800 x 600). Attempting to set new screen size.
+2026-09-25 20:04:02 - Found eligible graphics mode: 3 [1024 x 768]
+2026-09-25 20:04:02 - Found eligible graphics mode: 4 [1280 x 1024]
+2026-09-25 20:04:02 - Found eligible graphics mode: 5 [1600 x 1200]
+2026-09-25 20:04:02 - Setting graphics mode to: 3 [1024 x 768]
+2026-09-25 20:04:02 - Successfully set graphics mode to: 3
+2026-09-25 20:04:02 - New screen size = 1024 x 768
+2026-09-25 20:04:02 - Screen size = 1024 x 768
+2026-09-25 20:04:02 - Char width=8 height=19
+2026-09-25 20:04:02 - Loading images
+2026-09-25 20:04:02 - Show splash screen
+2026-09-25 20:04:02 - Splash screen start time: 103116710206 (clk=3645689, ConIn=991B7398, WaitForKey=97396898)
+2026-09-25 20:04:12 - Splash screen countdown timer expired
+2026-09-25 20:04:12 - Exit splash screen
+2026-09-25 20:04:12 - Initializing spin lock (Align=64)
+2026-09-25 20:04:12 - *** TEST SESSION - 2026-09-25 20:04:12 ***
+2026-09-25 20:04:12 - CPU selection mode = 1
+2026-09-25 20:04:12 - MTRR Settings:
+2026-09-25 20:04:12 - =============
+2026-09-25 20:04:12 - MTRR Default Type: 0000000000000C06
+2026-09-25 20:04:12 - Fixed MTRR[00]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[01]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[02]   : 0000000000000000
+2026-09-25 20:04:12 - Fixed MTRR[03]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[04]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[05]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[06]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[07]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[08]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[09]   : 0606060606060606
+2026-09-25 20:04:12 - Fixed MTRR[10]   : 0606060606060606
+2026-09-25 20:04:12 - Variable MTRR[00]: Base=00000000C0000000 Mask=0000007FC0000800
+2026-09-25 20:04:12 - Variable MTRR[01]: Base=00000000A0000000 Mask=0000007FE0000800
+2026-09-25 20:04:12 - Variable MTRR[02]: Base=000000009E000000 Mask=0000007FFE000800
+2026-09-25 20:04:12 - Variable MTRR[03]: Base=000000009D000000 Mask=0000007FFF000800
+2026-09-25 20:04:12 - Variable MTRR[04]: Base=0000002000000000 Mask=0000006000000800
+2026-09-25 20:04:12 - Variable MTRR[05]: Base=0000001000000000 Mask=0000007000000800
+2026-09-25 20:04:12 - Variable MTRR[06]: Base=0000004000000000 Mask=0000004000000800
+2026-09-25 20:04:12 - 
+2026-09-25 20:04:12 - Available Variable MTRR    : 8
+2026-09-25 20:04:12 - 
+2026-09-25 20:04:12 - Memory Ranges:
+2026-09-25 20:04:12 - ====================================
+2026-09-25 20:04:12 - WB:0000000000000000-000000000009FFFF
+2026-09-25 20:04:12 - UC:00000000000A0000-00000000000BFFFF
+2026-09-25 20:04:12 - WB:00000000000C0000-000000009CFFFFFF
+2026-09-25 20:04:12 - UC:000000009D000000-00000000FFFFFFFF
+2026-09-25 20:04:12 - WB:0000000100000000-0000000FFFFFFFFF
+2026-09-25 20:04:12 - UC:0000001000000000-0000007FFFFFFFFF
+2026-09-25 20:04:12 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:04:12 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:04:12 - ReadMemoryRanges - Available Pages = 8314691
+2026-09-25 20:04:12 - Locking all memory ranges first...
+2026-09-25 20:04:12 - Skipping memory range 0x0 - 0x9F000 (636KB). Range too small.
+2026-09-25 20:04:12 - Skipping memory range 0x100000 - 0x800000 (7168KB). Range too small.
+2026-09-25 20:04:12 - Memory range locked: 0x900000 - 0x823DB000 (31134112KB of available memory left)
+2026-09-25 20:04:12 - Memory range locked: 0x8241B000 - 0x8FD66000 (30911604KB of available memory left)
+2026-09-25 20:04:12 - Memory range locked: 0x923DB000 - 0x93CD6000 (30886024KB of available memory left)
+2026-09-25 20:04:12 - Skipping memory range 0x98A20000 - 0x98CA3000 (2572KB). Range too small.
+2026-09-25 20:04:12 - Remaining memory is less than 16MB. Reducing memory range from 0x100000000 - 0x85C800000 (30875648KB) => 0x100000000 - 0x85C222000 (30869640KB) 
+2026-09-25 20:04:12 - Memory range locked: 0x100000000 - 0x85C222000 (16384KB of available memory left)
+2026-09-25 20:04:12 - All memory ranges successfully locked
+2026-09-25 20:04:12 - Starting pass #1 (of 4)
+2026-09-25 20:04:12 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:04:13 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:04:13 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:04:13 - Current CPU temperature: 53C
+2026-09-25 20:04:13 - Running test #0 (Test 0 [Address test, walking ones, 1 CPU])
+2026-09-25 20:04:13 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:04:13 - MtSupportRunAllTests - Start time: 610 ms
+2026-09-25 20:04:13 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:04:13 - MtSupportRunAllTests - Test execution time: 0.891s (Test 0 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:04:13 - Running test #1 (Test 1 [Address test, own address, 1 CPU])
+2026-09-25 20:04:13 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:04:14 - MtSupportRunAllTests - Start time: 1547 ms
+2026-09-25 20:04:14 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:04:22 - MtSupportRunAllTests - Test execution time: 8.514s (Test 1 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:04:22 - Running test #2 (Test 2 [Address test, own address])
+2026-09-25 20:04:22 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:04:22 - MtSupportRunAllTests - Start time: 10106 ms
+2026-09-25 20:04:22 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:04:29 - MtSupportRunAllTests - Test execution time: 6.654s (Test 2 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:04:29 - Running test #3 (Test 3 [Moving inversions, ones & zeroes])
+2026-09-25 20:04:29 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:04:29 - MtSupportRunAllTests - Start time: 16805 ms
+2026-09-25 20:04:29 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:04:55 - MtSupportRunAllTests - Test execution time: 25.521s (Test 3 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:04:55 - Running test #4 (Test 4 [Moving inversions, 8-bit pattern])
+2026-09-25 20:04:55 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:04:55 - MtSupportRunAllTests - Start time: 42413 ms
+2026-09-25 20:04:55 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:05:13 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:05:13 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:05:13 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:05:13 - Current CPU temperature: 73C
+2026-09-25 20:06:14 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:06:14 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:06:14 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:06:14 - Current CPU temperature: 75C
+2026-09-25 20:06:38 - MtSupportRunAllTests - Test execution time: 101.549s (Test 4 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:06:38 - Running test #5 (Test 5 [Moving inversions, random pattern])
+2026-09-25 20:06:38 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:06:38 - MtSupportRunAllTests - Start time: 144012 ms
+2026-09-25 20:06:38 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:07:15 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:07:15 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:07:15 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:07:15 - Current CPU temperature: 75C
+2026-09-25 20:08:16 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:08:16 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:08:16 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:08:16 - Current CPU temperature: 75C
+2026-09-25 20:08:25 - MtSupportRunAllTests - Test execution time: 105.381s (Test 5 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:08:25 - Running test #6 (Test 6 [Block move, 64-byte blocks])
+2026-09-25 20:08:25 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:08:25 - MtSupportRunAllTests - Start time: 249438 ms
+2026-09-25 20:08:25 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:09:17 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:09:17 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:09:17 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:09:17 - Current CPU temperature: 72C
+2026-09-25 20:09:35 - MtSupportRunAllTests - Test execution time: 69.923s (Test 6 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:09:35 - Running test #7 (Test 7 [Moving inversions, 32-bit pattern])
+2026-09-25 20:09:35 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:09:35 - MtSupportRunAllTests - Start time: 319406 ms
+2026-09-25 20:09:35 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:10:17 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:10:17 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:10:17 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:10:17 - Current CPU temperature: 80C
+2026-09-25 20:11:18 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:11:18 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:11:18 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:11:18 - Current CPU temperature: 75C
+2026-09-25 20:12:19 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:12:19 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:12:19 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:12:19 - Current CPU temperature: 74C
+2026-09-25 20:13:20 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:13:20 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:13:20 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:13:20 - Current CPU temperature: 76C
+2026-09-25 20:14:21 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:14:21 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:14:21 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:14:21 - Current CPU temperature: 74C
+2026-09-25 20:15:21 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:15:21 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:15:21 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:15:21 - Current CPU temperature: 74C
+2026-09-25 20:16:22 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:16:22 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:16:22 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:16:22 - Current CPU temperature: 74C
+2026-09-25 20:16:27 - MtSupportRunAllTests - Test execution time: 405.986s (Test 7 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:16:27 - Running test #8 (Test 8 [Random number sequence])
+2026-09-25 20:16:27 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:16:27 - MtSupportRunAllTests - Start time: 725443 ms
+2026-09-25 20:16:27 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:17:23 - poll_timings_coffeelake - SA_PERF_STATUS=26000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:17:23 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:17:23 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:17:23 - Current CPU temperature: 74C
+2026-09-25 20:17:42 - MtSupportRunAllTests - Test execution time: 74.016s (Test 8 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:17:42 - Running test #9 (Test 9 [Modulo 20, random pattern])
+2026-09-25 20:17:42 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:17:42 - MtSupportRunAllTests - Start time: 799545 ms
+2026-09-25 20:17:42 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:18:24 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:18:24 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:18:24 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:18:24 - Current CPU temperature: 76C
+2026-09-25 20:19:25 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:19:25 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:19:25 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:19:25 - Current CPU temperature: 79C
+2026-09-25 20:20:25 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:20:25 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:20:26 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:20:26 - Current CPU temperature: 79C
+2026-09-25 20:21:26 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:21:26 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:21:26 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:21:26 - Current CPU temperature: 79C
+2026-09-25 20:22:18 - MtSupportRunAllTests - Test execution time: 273.128s (Test 9 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:22:18 - Running test #10 (Test 10 [Bit fade test, 2 patterns, 1 CPU])
+2026-09-25 20:22:18 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:22:18 - MtSupportRunAllTests - Start time: 1072718 ms
+2026-09-25 20:22:18 - Start bit fade test (0x0 - 0x85C800000)
+2026-09-25 20:22:18 - Starting Stage 0, Pattern=00000000
+2026-09-25 20:22:22 - Finished Stage 0, Pattern=00000000
+2026-09-25 20:22:22 - Sleep start time: 1076881
+2026-09-25 20:22:23 - Sleep time: 300000
+2026-09-25 20:22:23 - Test 10 - Sleeping (299 seconds remaining)
+2026-09-25 20:22:27 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:22:27 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:22:27 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:22:27 - Current CPU temperature: 64C
+2026-09-25 20:22:53 - Slept for 29 seconds
+2026-09-25 20:23:23 - Slept for 59 seconds
+2026-09-25 20:23:28 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:23:28 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:23:28 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:23:28 - Current CPU temperature: 60C
+2026-09-25 20:23:53 - Slept for 89 seconds
+2026-09-25 20:24:23 - Slept for 119 seconds
+2026-09-25 20:24:29 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:24:29 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:24:29 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:24:29 - Current CPU temperature: 63C
+2026-09-25 20:24:53 - Slept for 148 seconds
+2026-09-25 20:25:23 - Slept for 178 seconds
+2026-09-25 20:25:29 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:25:29 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:25:29 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:25:29 - Current CPU temperature: 64C
+2026-09-25 20:25:54 - Slept for 208 seconds
+2026-09-25 20:26:24 - Slept for 238 seconds
+2026-09-25 20:26:30 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:26:30 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:26:30 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:26:30 - Current CPU temperature: 64C
+2026-09-25 20:26:54 - Slept for 267 seconds
+2026-09-25 20:27:24 - Slept for 297 seconds
+2026-09-25 20:27:26 - Starting Stage 1, Pattern=00000000
+2026-09-25 20:27:31 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:27:31 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:27:31 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:27:31 - Current CPU temperature: 69C
+2026-09-25 20:27:35 - Finished Stage 1, Pattern=00000000
+2026-09-25 20:27:35 - Starting Stage 0, Pattern=FFFFFFFF
+2026-09-25 20:27:39 - Finished Stage 0, Pattern=FFFFFFFF
+2026-09-25 20:27:39 - Sleep start time: 1389628
+2026-09-25 20:27:39 - Sleep time: 300000
+2026-09-25 20:27:39 - Test 10 - Sleeping (299 seconds remaining)
+2026-09-25 20:28:09 - Slept for 29 seconds
+2026-09-25 20:28:32 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:28:32 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:28:32 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:28:32 - Current CPU temperature: 62C
+2026-09-25 20:28:40 - Slept for 59 seconds
+2026-09-25 20:29:10 - Slept for 89 seconds
+2026-09-25 20:29:33 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:29:33 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:29:33 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:29:33 - Current CPU temperature: 63C
+2026-09-25 20:29:40 - Slept for 119 seconds
+2026-09-25 20:30:10 - Slept for 148 seconds
+2026-09-25 20:30:33 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:30:33 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:30:33 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:30:33 - Current CPU temperature: 64C
+2026-09-25 20:30:40 - Slept for 178 seconds
+2026-09-25 20:31:10 - Slept for 208 seconds
+2026-09-25 20:31:34 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:31:34 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:31:34 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:31:34 - Current CPU temperature: 65C
+2026-09-25 20:31:40 - Slept for 238 seconds
+2026-09-25 20:32:11 - Slept for 267 seconds
+2026-09-25 20:32:35 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:32:35 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:32:35 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:32:35 - Current CPU temperature: 65C
+2026-09-25 20:32:41 - Slept for 297 seconds
+2026-09-25 20:32:43 - Starting Stage 1, Pattern=FFFFFFFF
+2026-09-25 20:32:52 - Finished Stage 1, Pattern=FFFFFFFF
+2026-09-25 20:32:52 - MtSupportRunAllTests - Test execution time: 625.398s (Test 10 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:32:52 - Running test #13 (Test 13 [Hammer test])
+2026-09-25 20:32:52 - MtSupportRunAllTests - Setting random seed to 0x50415353
+2026-09-25 20:32:52 - MtSupportRunAllTests - Start time: 1698161 ms
+2026-09-25 20:32:52 - Start double-sided hammer test (0x0 - 0x85C800000, Step size: 0x1000000)
+2026-09-25 20:32:52 - Using random pattern
+2026-09-25 20:32:52 - # of segments to hammer: 15 (SegSize=2048MB, SkipSize=0MB)
+2026-09-25 20:32:53 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x900000 - 0x80900000]
+2026-09-25 20:33:04 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x100000000 - 0x180000000]
+2026-09-25 20:33:08 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x180000000 - 0x200000000]
+2026-09-25 20:33:12 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x200000000 - 0x280000000]
+2026-09-25 20:33:16 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x280000000 - 0x300000000]
+2026-09-25 20:33:20 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x300000000 - 0x380000000]
+2026-09-25 20:33:24 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x380000000 - 0x400000000]
+2026-09-25 20:33:28 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x400000000 - 0x480000000]
+2026-09-25 20:33:32 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x480000000 - 0x500000000]
+2026-09-25 20:33:36 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:33:36 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:33:36 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:33:36 - Current CPU temperature: 59C
+2026-09-25 20:33:36 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x500000000 - 0x580000000]
+2026-09-25 20:33:41 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x580000000 - 0x600000000]
+2026-09-25 20:33:45 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x600000000 - 0x680000000]
+2026-09-25 20:33:49 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x680000000 - 0x700000000]
+2026-09-25 20:33:53 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x700000000 - 0x780000000]
+2026-09-25 20:33:57 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x780000000 - 0x800000000]
+2026-09-25 20:34:01 - RunHammerTest - Running hammer test on 2 CPUs (737MB each) [0x800000000 - 0x85C222000]
+2026-09-25 20:34:04 - MtSupportRunAllTests - Test execution time: 71.220s (Test 13 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:34:04 - Finished pass #1 (of 4) (Cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:34:04 - Starting pass #2 (of 4)
+2026-09-25 20:34:04 - Running test #0 (Test 0 [Address test, walking ones, 1 CPU])
+2026-09-25 20:34:04 - MtSupportRunAllTests - Setting random seed to 0x8E5CECDE
+2026-09-25 20:34:04 - MtSupportRunAllTests - Start time: 1769449 ms
+2026-09-25 20:34:04 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:34:05 - MtSupportRunAllTests - Test execution time: 0.889s (Test 0 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:34:05 - Running test #1 (Test 1 [Address test, own address, 1 CPU])
+2026-09-25 20:34:05 - MtSupportRunAllTests - Setting random seed to 0x64457AD0
+2026-09-25 20:34:05 - MtSupportRunAllTests - Start time: 1770433 ms
+2026-09-25 20:34:05 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:34:13 - MtSupportRunAllTests - Test execution time: 8.515s (Test 1 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:34:13 - Running test #2 (Test 2 [Address test, own address])
+2026-09-25 20:34:14 - MtSupportRunAllTests - Setting random seed to 0xA8B744AC
+2026-09-25 20:34:14 - MtSupportRunAllTests - Start time: 1778994 ms
+2026-09-25 20:34:14 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:34:20 - MtSupportRunAllTests - Test execution time: 6.603s (Test 2 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:34:20 - Running test #3 (Test 3 [Moving inversions, ones & zeroes])
+2026-09-25 20:34:20 - MtSupportRunAllTests - Setting random seed to 0x4D4A984C
+2026-09-25 20:34:20 - MtSupportRunAllTests - Start time: 1785642 ms
+2026-09-25 20:34:20 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:34:36 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:34:37 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:34:37 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:34:37 - Current CPU temperature: 69C
+2026-09-25 20:35:18 - MtSupportRunAllTests - Test execution time: 57.142s (Test 3 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:35:18 - Running test #4 (Test 4 [Moving inversions, 8-bit pattern])
+2026-09-25 20:35:18 - MtSupportRunAllTests - Setting random seed to 0xD80AED26
+2026-09-25 20:35:18 - MtSupportRunAllTests - Start time: 1842830 ms
+2026-09-25 20:35:18 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:35:37 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:35:37 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:35:37 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:35:37 - Current CPU temperature: 74C
+2026-09-25 20:36:38 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:36:38 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:36:38 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:36:38 - Current CPU temperature: 74C
+2026-09-25 20:37:39 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:37:39 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:37:39 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:37:39 - Current CPU temperature: 74C
+2026-09-25 20:38:40 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:38:40 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:38:40 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:38:40 - Current CPU temperature: 76C
+2026-09-25 20:39:17 - MtSupportRunAllTests - Test execution time: 235.372s (Test 4 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:39:17 - Running test #5 (Test 5 [Moving inversions, random pattern])
+2026-09-25 20:39:17 - MtSupportRunAllTests - Setting random seed to 0xAC2D43A2
+2026-09-25 20:39:17 - MtSupportRunAllTests - Start time: 2078247 ms
+2026-09-25 20:39:17 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:39:41 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:39:41 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:39:41 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:39:41 - Current CPU temperature: 74C
+2026-09-25 20:39:44 - [MEM ERROR - Data] Test: 5, CPU: 6, Address: 106E32E28, Expected: 6042F5C3, Actual: 60C2F5C3
+2026-09-25 20:40:41 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:40:41 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:40:41 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:40:41 - Current CPU temperature: 75C
+2026-09-25 20:41:42 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:41:42 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:41:42 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:41:42 - Current CPU temperature: 74C
+2026-09-25 20:42:43 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:42:43 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:42:43 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:42:43 - Current CPU temperature: 75C
+2026-09-25 20:43:44 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:43:44 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:43:44 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:43:44 - Current CPU temperature: 75C
+2026-09-25 20:44:35 - MtSupportRunAllTests - Test execution time: 314.008s (Test 5 cumulative error count: 1, buffer full count: 0)
+2026-09-25 20:44:35 - Running test #6 (Test 6 [Block move, 64-byte blocks])
+2026-09-25 20:44:35 - MtSupportRunAllTests - Setting random seed to 0x40185CEE
+2026-09-25 20:44:35 - MtSupportRunAllTests - Start time: 2392301 ms
+2026-09-25 20:44:35 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:44:45 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:44:45 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:44:45 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:44:45 - Current CPU temperature: 72C
+2026-09-25 20:45:45 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:45:45 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:45:45 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:45:45 - Current CPU temperature: 72C
+2026-09-25 20:46:46 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:46:46 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:46:46 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:46:46 - Current CPU temperature: 72C
+2026-09-25 20:47:47 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:47:47 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:47:47 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:47:47 - Current CPU temperature: 73C
+2026-09-25 20:47:48 - MtSupportRunAllTests - Test execution time: 191.025s (Test 6 cumulative error count: 0, buffer full count: 0)
+2026-09-25 20:47:48 - Running test #7 (Test 7 [Moving inversions, 32-bit pattern])
+2026-09-25 20:47:48 - MtSupportRunAllTests - Setting random seed to 0x70F82BD4
+2026-09-25 20:47:48 - MtSupportRunAllTests - Start time: 2583377 ms
+2026-09-25 20:47:48 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 20:48:48 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:48:48 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:48:48 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:48:48 - Current CPU temperature: 76C
+2026-09-25 20:49:49 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:49:49 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:49:49 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:49:49 - Current CPU temperature: 75C
+2026-09-25 20:50:50 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:50:50 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:50:50 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:50:50 - Current CPU temperature: 76C
+2026-09-25 20:51:51 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:51:51 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:51:51 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:51:51 - Current CPU temperature: 74C
+2026-09-25 20:52:51 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:52:51 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:52:51 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:52:51 - Current CPU temperature: 75C
+2026-09-25 20:53:52 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:53:52 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:53:52 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:53:52 - Current CPU temperature: 74C
+2026-09-25 20:54:53 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:54:53 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:54:53 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:54:53 - Current CPU temperature: 75C
+2026-09-25 20:55:54 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:55:54 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:55:54 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:55:54 - Current CPU temperature: 74C
+2026-09-25 20:56:55 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:56:55 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:56:55 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:56:55 - Current CPU temperature: 75C
+2026-09-25 20:57:56 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:57:56 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:57:56 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:57:56 - Current CPU temperature: 74C
+2026-09-25 20:58:56 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:58:56 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:58:56 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:58:56 - Current CPU temperature: 74C
+2026-09-25 20:59:57 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 20:59:57 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 20:59:57 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 20:59:57 - Current CPU temperature: 75C
+2026-09-25 21:00:58 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:00:58 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:00:58 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:00:58 - Current CPU temperature: 75C
+2026-09-25 21:01:59 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:01:59 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:01:59 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:01:59 - Current CPU temperature: 74C
+2026-09-25 21:03:00 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:03:00 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:03:00 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:03:00 - Current CPU temperature: 76C
+2026-09-25 21:03:52 - MtSupportRunAllTests - Test execution time: 952.030s (Test 7 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:03:52 - Running test #8 (Test 8 [Random number sequence])
+2026-09-25 21:03:52 - MtSupportRunAllTests - Setting random seed to 0x96F3A486
+2026-09-25 21:03:52 - MtSupportRunAllTests - Start time: 3535452 ms
+2026-09-25 21:03:52 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:04:01 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:04:01 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:04:01 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:04:01 - Current CPU temperature: 74C
+2026-09-25 21:04:12 - [MEM ERROR - Data] Test: 8, CPU: 6, Address: 106E32E28, Expected: C63299C7, Actual: C6B299C7
+2026-09-25 21:05:02 - poll_timings_coffeelake - SA_PERF_STATUS=26000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:05:02 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:05:02 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:05:02 - Current CPU temperature: 74C
+2026-09-25 21:06:02 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:06:02 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:06:02 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:06:02 - Current CPU temperature: 73C
+2026-09-25 21:07:03 - poll_timings_coffeelake - SA_PERF_STATUS=26000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:07:03 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:07:03 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:07:03 - Current CPU temperature: 74C
+2026-09-25 21:07:35 - MtSupportRunAllTests - Test execution time: 220.274s (Test 8 cumulative error count: 1, buffer full count: 0)
+2026-09-25 21:07:35 - Running test #9 (Test 9 [Modulo 20, random pattern])
+2026-09-25 21:07:35 - MtSupportRunAllTests - Setting random seed to 0x9A2DD4B0
+2026-09-25 21:07:35 - MtSupportRunAllTests - Start time: 3755777 ms
+2026-09-25 21:07:35 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:08:04 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:08:04 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:08:04 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:08:04 - Current CPU temperature: 76C
+2026-09-25 21:09:05 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:09:05 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:09:05 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:09:05 - Current CPU temperature: 77C
+2026-09-25 21:10:06 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:10:06 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:10:06 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:10:06 - Current CPU temperature: 79C
+2026-09-25 21:11:06 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:11:06 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:11:06 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:11:06 - Current CPU temperature: 76C
+2026-09-25 21:12:07 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:12:07 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:12:07 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:12:07 - Current CPU temperature: 77C
+2026-09-25 21:13:08 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:13:08 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:13:08 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:13:08 - Current CPU temperature: 79C
+2026-09-25 21:14:09 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:14:09 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:14:09 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:14:09 - Current CPU temperature: 76C
+2026-09-25 21:15:10 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:15:10 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:15:10 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:15:10 - Current CPU temperature: 76C
+2026-09-25 21:16:10 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:16:10 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:16:10 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:16:10 - Current CPU temperature: 77C
+2026-09-25 21:17:11 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:17:11 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:17:11 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:17:11 - Current CPU temperature: 76C
+2026-09-25 21:18:12 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:18:12 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:18:12 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:18:12 - Current CPU temperature: 76C
+2026-09-25 21:19:13 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:19:13 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:19:13 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:19:13 - Current CPU temperature: 77C
+2026-09-25 21:20:14 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:20:14 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:20:14 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:20:14 - Current CPU temperature: 76C
+2026-09-25 21:21:14 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:21:14 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:21:14 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:21:14 - Current CPU temperature: 78C
+2026-09-25 21:21:19 - MtSupportRunAllTests - Test execution time: 813.423s (Test 9 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:21:19 - Running test #10 (Test 10 [Bit fade test, 2 patterns, 1 CPU])
+2026-09-25 21:21:19 - MtSupportRunAllTests - Setting random seed to 0x1A0C3AE4
+2026-09-25 21:21:19 - MtSupportRunAllTests - Start time: 4569245 ms
+2026-09-25 21:21:19 - Start bit fade test (0x0 - 0x85C800000)
+2026-09-25 21:21:19 - Starting Stage 0, Pattern=00000000
+2026-09-25 21:21:23 - Finished Stage 0, Pattern=00000000
+2026-09-25 21:21:23 - Sleep start time: 4573406
+2026-09-25 21:21:23 - Sleep time: 300000
+2026-09-25 21:21:23 - Test 10 - Sleeping (299 seconds remaining)
+2026-09-25 21:21:54 - Slept for 29 seconds
+2026-09-25 21:22:15 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:22:15 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:22:15 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:22:15 - Current CPU temperature: 59C
+2026-09-25 21:22:24 - Slept for 59 seconds
+2026-09-25 21:22:54 - Slept for 89 seconds
+2026-09-25 21:23:16 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:23:16 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:23:16 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:23:16 - Current CPU temperature: 61C
+2026-09-25 21:23:24 - Slept for 119 seconds
+2026-09-25 21:23:54 - Slept for 148 seconds
+2026-09-25 21:24:17 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:24:17 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:24:17 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:24:17 - Current CPU temperature: 63C
+2026-09-25 21:24:24 - Slept for 178 seconds
+2026-09-25 21:24:54 - Slept for 208 seconds
+2026-09-25 21:25:18 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:25:18 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:25:18 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:25:18 - Current CPU temperature: 64C
+2026-09-25 21:25:25 - Slept for 238 seconds
+2026-09-25 21:25:55 - Slept for 267 seconds
+2026-09-25 21:26:18 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:26:18 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:26:18 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:26:18 - Current CPU temperature: 64C
+2026-09-25 21:26:25 - Slept for 297 seconds
+2026-09-25 21:26:27 - Starting Stage 1, Pattern=00000000
+2026-09-25 21:26:36 - Finished Stage 1, Pattern=00000000
+2026-09-25 21:26:36 - Starting Stage 0, Pattern=FFFFFFFF
+2026-09-25 21:26:40 - Finished Stage 0, Pattern=FFFFFFFF
+2026-09-25 21:26:40 - Sleep start time: 4886040
+2026-09-25 21:26:40 - Sleep time: 300000
+2026-09-25 21:26:40 - Test 10 - Sleeping (299 seconds remaining)
+2026-09-25 21:27:10 - Slept for 29 seconds
+2026-09-25 21:27:19 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:27:19 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:27:19 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:27:19 - Current CPU temperature: 61C
+2026-09-25 21:27:40 - Slept for 59 seconds
+2026-09-25 21:28:10 - Slept for 89 seconds
+2026-09-25 21:28:20 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:28:20 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:28:20 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:28:20 - Current CPU temperature: 63C
+2026-09-25 21:28:41 - Slept for 119 seconds
+2026-09-25 21:29:11 - Slept for 148 seconds
+2026-09-25 21:29:21 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:29:21 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:29:21 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:29:21 - Current CPU temperature: 64C
+2026-09-25 21:29:41 - Slept for 178 seconds
+2026-09-25 21:30:11 - Slept for 208 seconds
+2026-09-25 21:30:22 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:30:22 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:30:22 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:30:22 - Current CPU temperature: 64C
+2026-09-25 21:30:41 - Slept for 238 seconds
+2026-09-25 21:31:11 - Slept for 267 seconds
+2026-09-25 21:31:22 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:31:22 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:31:22 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:31:22 - Current CPU temperature: 64C
+2026-09-25 21:31:42 - Slept for 297 seconds
+2026-09-25 21:31:44 - Starting Stage 1, Pattern=FFFFFFFF
+2026-09-25 21:31:52 - Finished Stage 1, Pattern=FFFFFFFF
+2026-09-25 21:31:52 - MtSupportRunAllTests - Test execution time: 625.237s (Test 10 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:31:52 - Running test #13 (Test 13 [Hammer test])
+2026-09-25 21:31:52 - MtSupportRunAllTests - Setting random seed to 0xDBFB5960
+2026-09-25 21:31:52 - MtSupportRunAllTests - Start time: 5194527 ms
+2026-09-25 21:31:52 - Start double-sided hammer test (0x0 - 0x85C800000, Step size: 0x1000000)
+2026-09-25 21:31:52 - Using random pattern
+2026-09-25 21:31:52 - # of segments to hammer: 15 (SegSize=2048MB, SkipSize=0MB)
+2026-09-25 21:31:53 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x900000 - 0x80900000]
+2026-09-25 21:32:11 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x100000000 - 0x180000000]
+2026-09-25 21:32:20 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x180000000 - 0x200000000]
+2026-09-25 21:32:23 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:32:23 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:32:23 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:32:23 - Current CPU temperature: 59C
+2026-09-25 21:32:29 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x200000000 - 0x280000000]
+2026-09-25 21:32:38 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x280000000 - 0x300000000]
+2026-09-25 21:32:47 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x300000000 - 0x380000000]
+2026-09-25 21:32:56 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x380000000 - 0x400000000]
+2026-09-25 21:33:05 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x400000000 - 0x480000000]
+2026-09-25 21:33:15 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x480000000 - 0x500000000]
+2026-09-25 21:33:24 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x500000000 - 0x580000000]
+2026-09-25 21:33:24 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:33:24 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:33:24 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:33:24 - Current CPU temperature: 59C
+2026-09-25 21:33:32 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x580000000 - 0x600000000]
+2026-09-25 21:33:42 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x600000000 - 0x680000000]
+2026-09-25 21:33:51 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x680000000 - 0x700000000]
+2026-09-25 21:34:00 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x700000000 - 0x780000000]
+2026-09-25 21:34:09 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x780000000 - 0x800000000]
+2026-09-25 21:34:18 - RunHammerTest - Running hammer test on 2 CPUs (737MB each) [0x800000000 - 0x85C222000]
+2026-09-25 21:34:24 - MtSupportRunAllTests - Test execution time: 150.086s (Test 13 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:34:24 - Finished pass #2 (of 4) (Cumulative error count: 2, buffer full count: 0)
+2026-09-25 21:34:24 - Starting pass #3 (of 4)
+2026-09-25 21:34:24 - Running test #0 (Test 0 [Address test, walking ones, 1 CPU])
+2026-09-25 21:34:24 - MtSupportRunAllTests - Setting random seed to 0x505329F0
+2026-09-25 21:34:24 - MtSupportRunAllTests - Start time: 5344681 ms
+2026-09-25 21:34:24 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:34:25 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:34:25 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:34:25 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:34:25 - Current CPU temperature: 59C
+2026-09-25 21:34:25 - MtSupportRunAllTests - Test execution time: 0.934s (Test 0 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:34:25 - Running test #1 (Test 1 [Address test, own address, 1 CPU])
+2026-09-25 21:34:25 - MtSupportRunAllTests - Setting random seed to 0x2507D27C
+2026-09-25 21:34:25 - MtSupportRunAllTests - Start time: 5345660 ms
+2026-09-25 21:34:25 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:34:34 - MtSupportRunAllTests - Test execution time: 8.517s (Test 1 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:34:34 - Running test #2 (Test 2 [Address test, own address])
+2026-09-25 21:34:34 - MtSupportRunAllTests - Setting random seed to 0x73D567EE
+2026-09-25 21:34:34 - MtSupportRunAllTests - Start time: 5354269 ms
+2026-09-25 21:34:34 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:34:41 - MtSupportRunAllTests - Test execution time: 6.640s (Test 2 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:34:41 - Running test #3 (Test 3 [Moving inversions, ones & zeroes])
+2026-09-25 21:34:41 - MtSupportRunAllTests - Setting random seed to 0x20770970
+2026-09-25 21:34:41 - MtSupportRunAllTests - Start time: 5360954 ms
+2026-09-25 21:34:41 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:35:25 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:35:26 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:35:26 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:35:26 - Current CPU temperature: 73C
+2026-09-25 21:35:39 - MtSupportRunAllTests - Test execution time: 57.126s (Test 3 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:35:39 - Running test #4 (Test 4 [Moving inversions, 8-bit pattern])
+2026-09-25 21:35:39 - MtSupportRunAllTests - Setting random seed to 0xA7B4C3B0
+2026-09-25 21:35:39 - MtSupportRunAllTests - Start time: 5418125 ms
+2026-09-25 21:35:39 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:36:26 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:36:26 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:36:26 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:36:26 - Current CPU temperature: 74C
+2026-09-25 21:37:27 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:37:27 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:37:27 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:37:27 - Current CPU temperature: 74C
+2026-09-25 21:38:28 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:38:28 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:38:28 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:38:28 - Current CPU temperature: 74C
+2026-09-25 21:39:29 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:39:29 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:39:29 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:39:29 - Current CPU temperature: 74C
+2026-09-25 21:39:37 - MtSupportRunAllTests - Test execution time: 235.377s (Test 4 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:39:37 - Running test #5 (Test 5 [Moving inversions, random pattern])
+2026-09-25 21:39:37 - MtSupportRunAllTests - Setting random seed to 0x7CEB8A1E
+2026-09-25 21:39:37 - MtSupportRunAllTests - Start time: 5653547 ms
+2026-09-25 21:39:37 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:40:05 - [MEM ERROR - Data] Test: 5, CPU: 2, Address: 106E32E28, Expected: 06563D5F, Actual: 06D63D5F
+2026-09-25 21:40:30 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:40:30 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:40:30 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:40:30 - Current CPU temperature: 76C
+2026-09-25 21:41:30 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:41:30 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:41:30 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:41:30 - Current CPU temperature: 77C
+2026-09-25 21:42:31 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:42:31 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:42:31 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:42:31 - Current CPU temperature: 74C
+2026-09-25 21:43:32 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:43:32 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:43:32 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:43:32 - Current CPU temperature: 75C
+2026-09-25 21:44:33 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:44:33 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:44:33 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:44:33 - Current CPU temperature: 75C
+2026-09-25 21:44:55 - MtSupportRunAllTests - Test execution time: 314.037s (Test 5 cumulative error count: 3, buffer full count: 0)
+2026-09-25 21:44:55 - Running test #6 (Test 6 [Block move, 64-byte blocks])
+2026-09-25 21:44:55 - MtSupportRunAllTests - Setting random seed to 0x16FF7BB6
+2026-09-25 21:44:55 - MtSupportRunAllTests - Start time: 5967629 ms
+2026-09-25 21:44:55 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:45:34 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:45:34 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:45:34 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:45:34 - Current CPU temperature: 72C
+2026-09-25 21:46:34 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:46:34 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:46:34 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:46:34 - Current CPU temperature: 72C
+2026-09-25 21:47:35 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:47:35 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:47:35 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:47:35 - Current CPU temperature: 72C
+2026-09-25 21:48:09 - MtSupportRunAllTests - Test execution time: 191.112s (Test 6 cumulative error count: 0, buffer full count: 0)
+2026-09-25 21:48:09 - Running test #7 (Test 7 [Moving inversions, 32-bit pattern])
+2026-09-25 21:48:09 - MtSupportRunAllTests - Setting random seed to 0x593F86BA
+2026-09-25 21:48:09 - MtSupportRunAllTests - Start time: 6158785 ms
+2026-09-25 21:48:09 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 21:48:36 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:48:36 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:48:36 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:48:36 - Current CPU temperature: 78C
+2026-09-25 21:49:33 - [MEM ERROR - Data] Test: 7, CPU: 2, Address: 106E32E28, Expected: FF7FFFFF, Actual: FFFFFFFF
+2026-09-25 21:49:37 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:49:37 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:49:37 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:49:37 - Current CPU temperature: 74C
+2026-09-25 21:50:38 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:50:38 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:50:38 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:50:38 - Current CPU temperature: 74C
+2026-09-25 21:51:39 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:51:39 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:51:39 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:51:39 - Current CPU temperature: 75C
+2026-09-25 21:52:40 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:52:40 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:52:40 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:52:40 - Current CPU temperature: 74C
+2026-09-25 21:53:40 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:53:40 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:53:40 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:53:40 - Current CPU temperature: 74C
+2026-09-25 21:54:41 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:54:41 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:54:41 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:54:41 - Current CPU temperature: 74C
+2026-09-25 21:55:42 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:55:42 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:55:42 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:55:42 - Current CPU temperature: 74C
+2026-09-25 21:56:43 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:56:43 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:56:43 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:56:43 - Current CPU temperature: 74C
+2026-09-25 21:57:44 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:57:44 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:57:44 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:57:44 - Current CPU temperature: 74C
+2026-09-25 21:58:45 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:58:45 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:58:45 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:58:45 - Current CPU temperature: 74C
+2026-09-25 21:59:46 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 21:59:46 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 21:59:46 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 21:59:46 - Current CPU temperature: 75C
+2026-09-25 22:00:46 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:00:46 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:00:46 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:00:46 - Current CPU temperature: 75C
+2026-09-25 22:01:47 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:01:47 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:01:47 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:01:47 - Current CPU temperature: 74C
+2026-09-25 22:02:48 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:02:48 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:02:48 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:02:48 - Current CPU temperature: 74C
+2026-09-25 22:03:49 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:03:49 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:03:49 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:03:49 - Current CPU temperature: 74C
+2026-09-25 22:04:13 - MtSupportRunAllTests - Test execution time: 952.338s (Test 7 cumulative error count: 1, buffer full count: 0)
+2026-09-25 22:04:13 - Running test #8 (Test 8 [Random number sequence])
+2026-09-25 22:04:13 - MtSupportRunAllTests - Setting random seed to 0xC203D71C
+2026-09-25 22:04:13 - MtSupportRunAllTests - Start time: 7111168 ms
+2026-09-25 22:04:13 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:04:33 - [MEM ERROR - Data] Test: 8, CPU: 2, Address: 106E32E28, Expected: E8531F39, Actual: E8D31F39
+2026-09-25 22:04:50 - poll_timings_coffeelake - SA_PERF_STATUS=26000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:04:50 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:04:50 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:04:50 - Current CPU temperature: 73C
+2026-09-25 22:05:51 - poll_timings_coffeelake - SA_PERF_STATUS=26000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:05:51 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:05:51 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:05:51 - Current CPU temperature: 74C
+2026-09-25 22:06:52 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:06:52 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:06:52 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:06:52 - Current CPU temperature: 74C
+2026-09-25 22:07:52 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:07:52 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:07:52 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:07:53 - Current CPU temperature: 74C
+2026-09-25 22:07:56 - MtSupportRunAllTests - Test execution time: 220.111s (Test 8 cumulative error count: 3, buffer full count: 0)
+2026-09-25 22:07:56 - Running test #9 (Test 9 [Modulo 20, random pattern])
+2026-09-25 22:07:56 - MtSupportRunAllTests - Setting random seed to 0xA1DE6B8A
+2026-09-25 22:07:56 - MtSupportRunAllTests - Start time: 7331324 ms
+2026-09-25 22:07:56 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:08:53 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:08:53 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:08:53 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:08:53 - Current CPU temperature: 76C
+2026-09-25 22:09:54 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:09:54 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:09:54 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:09:54 - Current CPU temperature: 76C
+2026-09-25 22:10:55 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:10:55 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:10:55 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:10:55 - Current CPU temperature: 78C
+2026-09-25 22:11:56 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:11:56 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:11:56 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:11:56 - Current CPU temperature: 76C
+2026-09-25 22:12:56 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:12:56 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:12:56 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:12:56 - Current CPU temperature: 76C
+2026-09-25 22:13:57 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:13:57 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:13:57 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:13:57 - Current CPU temperature: 76C
+2026-09-25 22:14:58 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:14:58 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:14:58 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:14:58 - Current CPU temperature: 76C
+2026-09-25 22:15:59 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:15:59 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:15:59 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:15:59 - Current CPU temperature: 76C
+2026-09-25 22:17:00 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:17:00 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:17:00 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:17:00 - Current CPU temperature: 76C
+2026-09-25 22:18:00 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:18:00 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:18:00 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:18:00 - Current CPU temperature: 77C
+2026-09-25 22:19:01 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:19:01 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:19:01 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:19:01 - Current CPU temperature: 76C
+2026-09-25 22:20:02 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:20:02 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:20:02 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:20:02 - Current CPU temperature: 76C
+2026-09-25 22:21:03 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:21:03 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:21:03 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:21:03 - Current CPU temperature: 75C
+2026-09-25 22:21:40 - MtSupportRunAllTests - Test execution time: 813.380s (Test 9 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:21:40 - Running test #10 (Test 10 [Bit fade test, 2 patterns, 1 CPU])
+2026-09-25 22:21:40 - MtSupportRunAllTests - Setting random seed to 0x171BEA3E
+2026-09-25 22:21:40 - MtSupportRunAllTests - Start time: 8144749 ms
+2026-09-25 22:21:40 - Start bit fade test (0x0 - 0x85C800000)
+2026-09-25 22:21:40 - Starting Stage 0, Pattern=00000000
+2026-09-25 22:21:44 - Finished Stage 0, Pattern=00000000
+2026-09-25 22:21:44 - Sleep start time: 8148909
+2026-09-25 22:21:44 - Sleep time: 300000
+2026-09-25 22:21:44 - Test 10 - Sleeping (299 seconds remaining)
+2026-09-25 22:22:04 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:22:04 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:22:04 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:22:04 - Current CPU temperature: 59C
+2026-09-25 22:22:14 - Slept for 29 seconds
+2026-09-25 22:22:45 - Slept for 59 seconds
+2026-09-25 22:23:04 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:23:04 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:23:04 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:23:04 - Current CPU temperature: 59C
+2026-09-25 22:23:15 - Slept for 89 seconds
+2026-09-25 22:23:45 - Slept for 119 seconds
+2026-09-25 22:24:05 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:24:05 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:24:05 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:24:05 - Current CPU temperature: 61C
+2026-09-25 22:24:15 - Slept for 148 seconds
+2026-09-25 22:24:45 - Slept for 178 seconds
+2026-09-25 22:25:06 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:25:06 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:25:06 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:25:06 - Current CPU temperature: 63C
+2026-09-25 22:25:15 - Slept for 208 seconds
+2026-09-25 22:25:45 - Slept for 238 seconds
+2026-09-25 22:26:07 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:26:07 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:26:07 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:26:07 - Current CPU temperature: 62C
+2026-09-25 22:26:16 - Slept for 267 seconds
+2026-09-25 22:26:46 - Slept for 297 seconds
+2026-09-25 22:26:48 - Starting Stage 1, Pattern=00000000
+2026-09-25 22:26:57 - Finished Stage 1, Pattern=00000000
+2026-09-25 22:26:57 - Starting Stage 0, Pattern=FFFFFFFF
+2026-09-25 22:27:01 - Finished Stage 0, Pattern=FFFFFFFF
+2026-09-25 22:27:01 - Sleep start time: 8461553
+2026-09-25 22:27:01 - Sleep time: 300000
+2026-09-25 22:27:01 - Test 10 - Sleeping (299 seconds remaining)
+2026-09-25 22:27:08 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:27:08 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:27:08 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:27:08 - Current CPU temperature: 60C
+2026-09-25 22:27:31 - Slept for 29 seconds
+2026-09-25 22:28:01 - Slept for 59 seconds
+2026-09-25 22:28:08 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:28:08 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:28:08 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:28:08 - Current CPU temperature: 62C
+2026-09-25 22:28:31 - Slept for 89 seconds
+2026-09-25 22:29:02 - Slept for 119 seconds
+2026-09-25 22:29:09 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:29:09 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:29:09 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:29:09 - Current CPU temperature: 63C
+2026-09-25 22:29:32 - Slept for 148 seconds
+2026-09-25 22:30:02 - Slept for 178 seconds
+2026-09-25 22:30:10 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:30:10 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:30:10 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:30:10 - Current CPU temperature: 65C
+2026-09-25 22:30:32 - Slept for 208 seconds
+2026-09-25 22:31:02 - Slept for 238 seconds
+2026-09-25 22:31:11 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:31:11 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:31:11 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:31:11 - Current CPU temperature: 65C
+2026-09-25 22:31:32 - Slept for 267 seconds
+2026-09-25 22:32:02 - Slept for 297 seconds
+2026-09-25 22:32:05 - Starting Stage 1, Pattern=FFFFFFFF
+2026-09-25 22:32:12 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:32:12 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:32:12 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:32:12 - Current CPU temperature: 69C
+2026-09-25 22:32:13 - Finished Stage 1, Pattern=FFFFFFFF
+2026-09-25 22:32:13 - MtSupportRunAllTests - Test execution time: 625.280s (Test 10 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:32:13 - Running test #13 (Test 13 [Hammer test])
+2026-09-25 22:32:13 - MtSupportRunAllTests - Setting random seed to 0xE25BB342
+2026-09-25 22:32:13 - MtSupportRunAllTests - Start time: 8770081 ms
+2026-09-25 22:32:13 - Start double-sided hammer test (0x0 - 0x85C800000, Step size: 0x1000000)
+2026-09-25 22:32:13 - Using random pattern
+2026-09-25 22:32:13 - # of segments to hammer: 15 (SegSize=2048MB, SkipSize=0MB)
+2026-09-25 22:32:14 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x900000 - 0x80900000]
+2026-09-25 22:32:31 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x100000000 - 0x180000000]
+2026-09-25 22:32:40 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x180000000 - 0x200000000]
+2026-09-25 22:32:48 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x200000000 - 0x280000000]
+2026-09-25 22:32:57 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x280000000 - 0x300000000]
+2026-09-25 22:33:05 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x300000000 - 0x380000000]
+2026-09-25 22:33:12 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:33:12 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:33:12 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:33:12 - Current CPU temperature: 61C
+2026-09-25 22:33:14 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x380000000 - 0x400000000]
+2026-09-25 22:33:23 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x400000000 - 0x480000000]
+2026-09-25 22:33:31 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x480000000 - 0x500000000]
+2026-09-25 22:33:40 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x500000000 - 0x580000000]
+2026-09-25 22:33:48 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x580000000 - 0x600000000]
+2026-09-25 22:33:58 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x600000000 - 0x680000000]
+2026-09-25 22:34:07 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x680000000 - 0x700000000]
+2026-09-25 22:34:13 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:34:13 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:34:13 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:34:13 - Current CPU temperature: 58C
+2026-09-25 22:34:16 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x700000000 - 0x780000000]
+2026-09-25 22:34:24 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x780000000 - 0x800000000]
+2026-09-25 22:34:33 - RunHammerTest - Running hammer test on 2 CPUs (737MB each) [0x800000000 - 0x85C222000]
+2026-09-25 22:34:39 - MtSupportRunAllTests - Test execution time: 143.678s (Test 13 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:34:39 - Finished pass #3 (of 4) (Cumulative error count: 7, buffer full count: 0)
+2026-09-25 22:34:39 - Starting pass #4 (of 4)
+2026-09-25 22:34:39 - Running test #0 (Test 0 [Address test, walking ones, 1 CPU])
+2026-09-25 22:34:39 - MtSupportRunAllTests - Setting random seed to 0xE7A7BB7C
+2026-09-25 22:34:39 - MtSupportRunAllTests - Start time: 8913826 ms
+2026-09-25 22:34:39 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:34:40 - MtSupportRunAllTests - Test execution time: 0.890s (Test 0 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:34:40 - Running test #1 (Test 1 [Address test, own address, 1 CPU])
+2026-09-25 22:34:40 - MtSupportRunAllTests - Setting random seed to 0xB2E74DC0
+2026-09-25 22:34:40 - MtSupportRunAllTests - Start time: 8914762 ms
+2026-09-25 22:34:40 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:34:49 - MtSupportRunAllTests - Test execution time: 8.517s (Test 1 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:34:49 - Running test #2 (Test 2 [Address test, own address])
+2026-09-25 22:34:49 - MtSupportRunAllTests - Setting random seed to 0xF793EFAE
+2026-09-25 22:34:49 - MtSupportRunAllTests - Start time: 8923324 ms
+2026-09-25 22:34:49 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:34:55 - MtSupportRunAllTests - Test execution time: 6.593s (Test 2 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:34:55 - Running test #3 (Test 3 [Moving inversions, ones & zeroes])
+2026-09-25 22:34:55 - MtSupportRunAllTests - Setting random seed to 0x99CCD8F6
+2026-09-25 22:34:55 - MtSupportRunAllTests - Start time: 8929962 ms
+2026-09-25 22:34:55 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:35:14 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:35:14 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:35:14 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:35:14 - Current CPU temperature: 72C
+2026-09-25 22:35:53 - MtSupportRunAllTests - Test execution time: 57.190s (Test 3 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:35:53 - Running test #4 (Test 4 [Moving inversions, 8-bit pattern])
+2026-09-25 22:35:53 - MtSupportRunAllTests - Setting random seed to 0x3A00CAC8
+2026-09-25 22:35:53 - MtSupportRunAllTests - Start time: 8987247 ms
+2026-09-25 22:35:53 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:36:15 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:36:15 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:36:15 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:36:15 - Current CPU temperature: 75C
+2026-09-25 22:37:16 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:37:16 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:37:16 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:37:16 - Current CPU temperature: 74C
+2026-09-25 22:38:16 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:38:16 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:38:16 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:38:16 - Current CPU temperature: 75C
+2026-09-25 22:39:17 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:39:17 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:39:17 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:39:17 - Current CPU temperature: 74C
+2026-09-25 22:39:52 - MtSupportRunAllTests - Test execution time: 235.380s (Test 4 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:39:52 - Running test #5 (Test 5 [Moving inversions, random pattern])
+2026-09-25 22:39:52 - MtSupportRunAllTests - Setting random seed to 0x0FA9BDC6
+2026-09-25 22:39:52 - MtSupportRunAllTests - Start time: 9222671 ms
+2026-09-25 22:39:52 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:40:18 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:40:18 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:40:18 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:40:18 - Current CPU temperature: 74C
+2026-09-25 22:40:19 - [MEM ERROR - Data] Test: 5, CPU: 6, Address: 106E32E28, Expected: AF52C977, Actual: AFD2C977
+2026-09-25 22:41:19 - poll_timings_coffeelake - SA_PERF_STATUS=29000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:41:19 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:41:19 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:41:19 - Current CPU temperature: 74C
+2026-09-25 22:42:20 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:42:20 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:42:20 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:42:20 - Current CPU temperature: 78C
+2026-09-25 22:43:20 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:43:20 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:43:20 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:43:20 - Current CPU temperature: 78C
+2026-09-25 22:44:21 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:44:21 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:44:21 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:44:21 - Current CPU temperature: 76C
+2026-09-25 22:45:10 - MtSupportRunAllTests - Test execution time: 314.148s (Test 5 cumulative error count: 6, buffer full count: 0)
+2026-09-25 22:45:10 - Running test #6 (Test 6 [Block move, 64-byte blocks])
+2026-09-25 22:45:10 - MtSupportRunAllTests - Setting random seed to 0xC1F6FCF0
+2026-09-25 22:45:10 - MtSupportRunAllTests - Start time: 9536865 ms
+2026-09-25 22:45:10 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:45:22 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:45:22 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:45:22 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:45:22 - Current CPU temperature: 71C
+2026-09-25 22:46:23 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:46:23 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:46:23 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:46:23 - Current CPU temperature: 72C
+2026-09-25 22:47:24 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:47:24 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:47:24 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:47:24 - Current CPU temperature: 72C
+2026-09-25 22:48:23 - MtSupportRunAllTests - Test execution time: 191.061s (Test 6 cumulative error count: 0, buffer full count: 0)
+2026-09-25 22:48:23 - Running test #7 (Test 7 [Moving inversions, 32-bit pattern])
+2026-09-25 22:48:23 - MtSupportRunAllTests - Setting random seed to 0xF91DAED4
+2026-09-25 22:48:23 - MtSupportRunAllTests - Start time: 9728022 ms
+2026-09-25 22:48:23 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 22:48:24 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:48:24 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:48:24 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:48:25 - Current CPU temperature: 80C
+2026-09-25 22:49:25 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:49:25 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:49:25 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:49:25 - Current CPU temperature: 76C
+2026-09-25 22:50:26 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:50:26 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:50:26 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:50:26 - Current CPU temperature: 74C
+2026-09-25 22:51:27 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:51:27 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:51:27 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:51:27 - Current CPU temperature: 74C
+2026-09-25 22:52:28 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:52:28 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:52:28 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:52:28 - Current CPU temperature: 74C
+2026-09-25 22:53:29 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:53:29 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:53:29 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:53:29 - Current CPU temperature: 74C
+2026-09-25 22:54:29 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:54:29 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:54:29 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:54:29 - Current CPU temperature: 74C
+2026-09-25 22:55:30 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:55:30 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:55:30 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:55:30 - Current CPU temperature: 74C
+2026-09-25 22:56:31 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:56:31 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:56:31 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:56:31 - Current CPU temperature: 73C
+2026-09-25 22:57:32 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:57:32 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:57:32 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:57:32 - Current CPU temperature: 74C
+2026-09-25 22:58:33 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:58:33 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:58:33 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:58:33 - Current CPU temperature: 74C
+2026-09-25 22:59:33 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 22:59:33 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 22:59:33 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 22:59:33 - Current CPU temperature: 74C
+2026-09-25 23:00:34 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:00:34 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:00:34 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:00:34 - Current CPU temperature: 74C
+2026-09-25 23:01:35 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:01:35 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:01:35 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:01:35 - Current CPU temperature: 74C
+2026-09-25 23:02:36 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:02:36 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:02:36 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:02:36 - Current CPU temperature: 74C
+2026-09-25 23:03:37 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:03:37 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:03:37 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:03:37 - Current CPU temperature: 74C
+2026-09-25 23:04:27 - MtSupportRunAllTests - Test execution time: 951.499s (Test 7 cumulative error count: 1, buffer full count: 0)
+2026-09-25 23:04:27 - Running test #8 (Test 8 [Random number sequence])
+2026-09-25 23:04:27 - MtSupportRunAllTests - Setting random seed to 0xB6CA9242
+2026-09-25 23:04:27 - MtSupportRunAllTests - Start time: 10679566 ms
+2026-09-25 23:04:27 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 23:04:37 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:04:38 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:04:38 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:04:38 - Current CPU temperature: 77C
+2026-09-25 23:04:47 - [MEM ERROR - Data] Test: 8, CPU: 6, Address: 106E32E28, Expected: 351F885E, Actual: 359F885E
+2026-09-25 23:05:38 - poll_timings_coffeelake - SA_PERF_STATUS=26000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:05:38 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:05:38 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:05:38 - Current CPU temperature: 73C
+2026-09-25 23:06:39 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:06:39 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:06:39 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:06:39 - Current CPU temperature: 77C
+2026-09-25 23:07:40 - poll_timings_coffeelake - SA_PERF_STATUS=27000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:07:40 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:07:40 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:07:40 - Current CPU temperature: 73C
+2026-09-25 23:08:10 - MtSupportRunAllTests - Test execution time: 220.118s (Test 8 cumulative error count: 5, buffer full count: 0)
+2026-09-25 23:08:10 - Running test #9 (Test 9 [Modulo 20, random pattern])
+2026-09-25 23:08:10 - MtSupportRunAllTests - Setting random seed to 0x9814BB58
+2026-09-25 23:08:10 - MtSupportRunAllTests - Start time: 10899728 ms
+2026-09-25 23:08:10 - Start memory range test (0x0 - 0x85C800000)
+2026-09-25 23:08:41 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:08:41 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:08:41 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:08:41 - Current CPU temperature: 76C
+2026-09-25 23:09:42 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:09:42 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:09:42 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:09:42 - Current CPU temperature: 77C
+2026-09-25 23:10:42 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:10:42 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:10:42 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:10:43 - Current CPU temperature: 77C
+2026-09-25 23:11:43 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:11:43 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:11:43 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:11:43 - Current CPU temperature: 77C
+2026-09-25 23:12:44 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:12:44 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:12:44 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:12:44 - Current CPU temperature: 76C
+2026-09-25 23:13:45 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:13:45 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:13:45 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:13:45 - Current CPU temperature: 77C
+2026-09-25 23:14:46 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:14:46 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:14:46 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:14:46 - Current CPU temperature: 76C
+2026-09-25 23:15:46 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:15:46 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:15:46 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:15:46 - Current CPU temperature: 76C
+2026-09-25 23:16:47 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:16:47 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:16:47 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:16:47 - Current CPU temperature: 77C
+2026-09-25 23:17:48 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:17:48 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:17:48 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:17:48 - Current CPU temperature: 75C
+2026-09-25 23:18:49 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:18:49 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:18:49 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:18:49 - Current CPU temperature: 76C
+2026-09-25 23:19:49 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:19:49 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:19:49 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:19:49 - Current CPU temperature: 76C
+2026-09-25 23:20:50 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:20:50 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:20:50 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:20:50 - Current CPU temperature: 78C
+2026-09-25 23:21:51 - poll_timings_coffeelake - SA_PERF_STATUS=2A000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:21:51 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:21:51 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:21:51 - Current CPU temperature: 76C
+2026-09-25 23:21:54 - MtSupportRunAllTests - Test execution time: 813.793s (Test 9 cumulative error count: 0, buffer full count: 0)
+2026-09-25 23:21:54 - Running test #10 (Test 10 [Bit fade test, 2 patterns, 1 CPU])
+2026-09-25 23:21:54 - MtSupportRunAllTests - Setting random seed to 0x672B41C6
+2026-09-25 23:21:54 - MtSupportRunAllTests - Start time: 11713567 ms
+2026-09-25 23:21:54 - Start bit fade test (0x0 - 0x85C800000)
+2026-09-25 23:21:54 - Starting Stage 0, Pattern=00000000
+2026-09-25 23:21:58 - Finished Stage 0, Pattern=00000000
+2026-09-25 23:21:58 - Sleep start time: 11717729
+2026-09-25 23:21:58 - Sleep time: 300000
+2026-09-25 23:21:58 - Test 10 - Sleeping (299 seconds remaining)
+2026-09-25 23:22:29 - Slept for 29 seconds
+2026-09-25 23:22:52 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:22:52 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:22:52 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:22:52 - Current CPU temperature: 59C
+2026-09-25 23:22:59 - Slept for 59 seconds
+2026-09-25 23:23:29 - Slept for 89 seconds
+2026-09-25 23:23:53 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:23:53 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:23:53 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:23:53 - Current CPU temperature: 61C
+2026-09-25 23:23:59 - Slept for 119 seconds
+2026-09-25 23:24:29 - Slept for 148 seconds
+2026-09-25 23:24:53 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:24:53 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:24:53 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:24:53 - Current CPU temperature: 63C
+2026-09-25 23:24:59 - Slept for 178 seconds
+2026-09-25 23:25:29 - Slept for 208 seconds
+2026-09-25 23:25:54 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:25:54 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:25:54 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:25:54 - Current CPU temperature: 65C
+2026-09-25 23:26:00 - Slept for 238 seconds
+2026-09-25 23:26:30 - Slept for 267 seconds
+2026-09-25 23:26:55 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:26:55 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:26:55 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:26:55 - Current CPU temperature: 65C
+2026-09-25 23:27:00 - Slept for 297 seconds
+2026-09-25 23:27:02 - Starting Stage 1, Pattern=00000000
+2026-09-25 23:27:11 - Finished Stage 1, Pattern=00000000
+2026-09-25 23:27:11 - Starting Stage 0, Pattern=FFFFFFFF
+2026-09-25 23:27:15 - Finished Stage 0, Pattern=FFFFFFFF
+2026-09-25 23:27:15 - Sleep start time: 12030364
+2026-09-25 23:27:15 - Sleep time: 300000
+2026-09-25 23:27:15 - Test 10 - Sleeping (299 seconds remaining)
+2026-09-25 23:27:45 - Slept for 29 seconds
+2026-09-25 23:27:56 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:27:56 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:27:56 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:27:56 - Current CPU temperature: 61C
+2026-09-25 23:28:15 - Slept for 59 seconds
+2026-09-25 23:28:45 - Slept for 89 seconds
+2026-09-25 23:28:57 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:28:57 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:28:57 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:28:57 - Current CPU temperature: 63C
+2026-09-25 23:29:16 - Slept for 119 seconds
+2026-09-25 23:29:46 - Slept for 148 seconds
+2026-09-25 23:29:57 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:29:57 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:29:57 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:29:57 - Current CPU temperature: 63C
+2026-09-25 23:30:16 - Slept for 178 seconds
+2026-09-25 23:30:46 - Slept for 208 seconds
+2026-09-25 23:30:58 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:30:58 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:30:58 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:30:58 - Current CPU temperature: 64C
+2026-09-25 23:31:16 - Slept for 238 seconds
+2026-09-25 23:31:46 - Slept for 267 seconds
+2026-09-25 23:31:59 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:31:59 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:31:59 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:31:59 - Current CPU temperature: 64C
+2026-09-25 23:32:17 - Slept for 297 seconds
+2026-09-25 23:32:19 - Starting Stage 1, Pattern=FFFFFFFF
+2026-09-25 23:32:27 - Finished Stage 1, Pattern=FFFFFFFF
+2026-09-25 23:32:27 - MtSupportRunAllTests - Test execution time: 625.246s (Test 10 cumulative error count: 0, buffer full count: 0)
+2026-09-25 23:32:27 - Running test #13 (Test 13 [Hammer test])
+2026-09-25 23:32:27 - MtSupportRunAllTests - Setting random seed to 0x2AB6F438
+2026-09-25 23:32:27 - MtSupportRunAllTests - Start time: 12338857 ms
+2026-09-25 23:32:27 - Start double-sided hammer test (0x0 - 0x85C800000, Step size: 0x1000000)
+2026-09-25 23:32:27 - Using random pattern
+2026-09-25 23:32:27 - # of segments to hammer: 15 (SegSize=2048MB, SkipSize=0MB)
+2026-09-25 23:32:28 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x900000 - 0x80900000]
+2026-09-25 23:32:46 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x100000000 - 0x180000000]
+2026-09-25 23:32:55 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x180000000 - 0x200000000]
+2026-09-25 23:33:00 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:33:00 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:33:00 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:33:00 - Current CPU temperature: 57C
+2026-09-25 23:33:04 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x200000000 - 0x280000000]
+2026-09-25 23:33:13 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x280000000 - 0x300000000]
+2026-09-25 23:33:22 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x300000000 - 0x380000000]
+2026-09-25 23:33:31 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x380000000 - 0x400000000]
+2026-09-25 23:33:40 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x400000000 - 0x480000000]
+2026-09-25 23:33:50 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x480000000 - 0x500000000]
+2026-09-25 23:33:59 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x500000000 - 0x580000000]
+2026-09-25 23:34:01 - poll_timings_coffeelake - SA_PERF_STATUS=28000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-25 23:34:01 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-25 23:34:01 - Current mem timings: 2666 MT/s (19-19-19-43)
+2026-09-25 23:34:01 - Current CPU temperature: 56C
+2026-09-25 23:34:07 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x580000000 - 0x600000000]
+2026-09-25 23:34:17 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x600000000 - 0x680000000]
+2026-09-25 23:34:26 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x680000000 - 0x700000000]
+2026-09-25 23:34:34 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x700000000 - 0x780000000]
+2026-09-25 23:34:43 - RunHammerTest - Running hammer test on 4 CPUs (512MB each) [0x780000000 - 0x800000000]
+2026-09-25 23:34:53 - RunHammerTest - Running hammer test on 2 CPUs (737MB each) [0x800000000 - 0x85C222000]
+2026-09-25 23:34:59 - MtSupportRunAllTests - Test execution time: 149.800s (Test 13 cumulative error count: 0, buffer full count: 0)
+2026-09-25 23:34:59 - Finished pass #4 (of 4) (Cumulative error count: 12, buffer full count: 0)
+2026-09-25 23:34:59 - Cleanup - Unlocking all memory ranges...
+2026-09-25 23:34:59 - All memory ranges successfully unlocked
+2026-09-25 23:35:01 - Test result: FAIL (Errors: 12)
+2026-09-26 05:42:35 - Display test result summary
+2026-09-26 05:43:48 - Enabling graphics mode
+2026-09-26 05:43:48 - Get screen size
+2026-09-26 05:43:48 - Current screen size: 800 x 600
+2026-09-26 05:43:48 - Setting graphics mode to: 3 [1024 x 768]
+2026-09-26 05:43:48 - Successfully set graphics mode to: 3
+2026-09-26 05:43:48 - New screen size = 1024 x 768
+2026-09-26 05:43:48 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-26 05:43:48 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
+2026-09-26 05:48:43 - [Slot 1] Found match with SPD0
+2026-09-26 05:48:43 - [Slot 3] Found match with SPD1
+2026-09-26 05:48:50 - poll_timings_coffeelake - SA_PERF_STATUS=2B000A14 (qclk_ratio=20, qclk_ref=0)
+2026-09-26 05:48:50 - get_mem_ctrl_timings - [0-0-0] 2666 MT/s (19-19-19-43)
