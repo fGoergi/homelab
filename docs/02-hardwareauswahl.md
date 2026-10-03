@@ -1,5 +1,10 @@
 # 02 – Hardwareauswahl
 
+**Kurz gesagt:** Wegen der stark gestiegenen RAM-Preise 2026 habe ich gezielt nach gebrauchter
+Business-Hardware gesucht, in der der Speicher bereits verbaut ist. Geworden ist es eine
+Lenovo ThinkStation P330 mit i7-9700K und 32 GB RAM für 360 €. Einen kompakten Tiny-PC,
+ein US-Angebot und klassische Server-Hardware habe ich mit Begründung verworfen.
+
 ## Marktlage im September 2026
 
 Die Auswahl wurde stark von der aktuellen Speicherknappheit geprägt. Durch die
@@ -10,7 +15,7 @@ Herbst 2025 noch deutlich unter 100 €, Anfang 2026 bereits ein Vielfaches davo
 Eine Entspannung wird von Analysten frühestens für 2027 erwartet.
 
 **Konsequenz für die Auswahl:** Ein Neubau mit aktueller Plattform war im Budget
-nicht sinnvoll darstellbar. Stattdessen wurde gezielt nach gebrauchter
+nicht sinnvoll darstellbar. Stattdessen habe ich gezielt nach gebrauchter
 Business-Hardware gesucht, bei der der Arbeitsspeicher bereits verbaut ist, weil
 das günstiger ist als der Einzelkauf der Module.
 
@@ -45,7 +50,8 @@ internationalem Rückversand aufwendig geworden.
 
 ### HPE ProLiant ML10 und vergleichbare Server-Systeme
 
-Verworfen nach Empfehlung aus dem Bekanntenkreis. Argumente dagegen:
+Aus dem Bekanntenkreis wurde mir echte Server-Hardware empfohlen. Ich habe mich
+nach Abwägung dagegen entschieden:
 
 - **ECC-RAM** ist teurer und in der aktuellen Marktlage besonders knapp; für ein
   Homelab ohne Verfügbarkeitsanspruch kein notwendiges Merkmal
@@ -67,6 +73,12 @@ belasten.
 **Lenovo ThinkStation P330 Gen2 (Tower)**, gekauft am 22.09.2026 über einen
 gewerblichen Händler auf eBay.de für 360 € inkl. MwSt.
 
+![Innenansicht der ThinkStation P330](../assets/screenshots/hardware-innenansicht.jpg)
+
+*Innenansicht nach dem Öffnen: oben links CPU-Kühler und RAM-Bereich, unten das
+400-W-Netzteil, rechts die Laufwerksschächte für spätere Festplatten.
+Seriennummern und MAC-Adresse sind geschwärzt.*
+
 | Komponente | Spezifikation |
 |---|---|
 | CPU | Intel Core i7-9700K, 8 Kerne / 8 Threads, bis 4,9 GHz Turbo |
@@ -76,7 +88,7 @@ gewerblichen Händler auf eBay.de für 360 € inkl. MwSt.
 | iGPU | Intel UHD Graphics 630 (Quick Sync) |
 | Netzteil | FSP 400 W, 80 PLUS |
 
-Vor dem Kauf wurde beim Händler bestätigt, dass die 32 GB als **2 × 16 GB**
+Vor dem Kauf habe ich mir vom Händler bestätigen lassen, dass die 32 GB als **2 × 16 GB**
 verbaut sind (zwei Slots bleiben frei) und es sich tatsächlich um die
 K-Variante der CPU handelt.
 
@@ -89,7 +101,7 @@ Optionen. Das Tower-Gehäuse bietet Platz für spätere Festplatten und kühlt
 besser als kompakte Bauformen. Die integrierte UHD 630 deckt die
 Transkodierungsanforderung ohne zusätzliche Grafikkarte ab.
 
-Verzichtet wurde bewusst auf ECC-Speicher und Fernwartung (iLO/iDRAC). Beides
+Bewusst verzichtet habe ich auf ECC-Speicher und Fernwartung (iLO/iDRAC). Beides
 sind Merkmale, von denen keine der formulierten Anforderungen profitiert.
 
 ## Restbudget
@@ -121,3 +133,18 @@ Geplante Optimierungen: C-States im BIOS aktivieren, CPU-Governor auf
 `powersave` oder `schedutil`, nicht benötigte Komponenten (WLAN, Audio) im BIOS
 deaktivieren, Spindown für Datenfestplatten. Zur Verifikation ist die Messung
 mit einem Steckdosenmessgerät vorgesehen (Vorher-/Nachher-Vergleich).
+
+## Was ich dabei gelernt habe
+
+- Beim Vergleich zählt der Endpreis, nicht der Angebotspreis. Beim US-Angebot
+  hätten Versand, Einfuhrumsatzsteuer und ein umständlicher Reklamationsweg den
+  scheinbaren Preisvorteil aufgefressen.
+- „Server-Hardware" ist für ein Homelab nicht automatisch die bessere Wahl.
+  Stromverbrauch, Lautstärke und eine iGPU mit Quick Sync waren für meine
+  Anforderungen wichtiger als ECC oder Fernwartung.
+- Faustregel für künftige Entscheidungen: 1 W Dauerverbrauch kostet rund 3 € im
+  Jahr.
+
+---
+
+[← 01 – Zielsetzung](01-zielsetzung.md) · [Übersicht](../README.md) · [03 – Eingangstest →](03-eingangstest.md)

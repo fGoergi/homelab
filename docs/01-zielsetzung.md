@@ -1,13 +1,18 @@
 # 01 – Zielsetzung und Anforderungen
 
+**Kurz gesagt:** Mit dem Heimserver will ich zwei Dinge erreichen: Virtualisierung, Linux und Netzwerk
+praktisch lernen und gleichzeitig Dienste betreiben, die im Haushalt und im Freundeskreis
+tatsächlich genutzt werden. Aus diesen Zielen leite ich hier die Anforderungen und die
+Grundentscheidung für Proxmox als Hypervisor ab.
+
 ## Motivation
 
-Das Projekt verfolgt zwei Ziele gleichzeitig. Zum einen soll es fachlich etwas
-bringen: Virtualisierung, Linux-Administration, Netzwerkgrundlagen und der
-Betrieb von Diensten über längere Zeit sind Themen, die sich schlecht nur aus
-Vorlesungen lernen lassen. Zum anderen soll am Ende etwas stehen, das
-tatsächlich genutzt wird, damit der Server nicht nach zwei Wochen ungenutzt in
-der Ecke steht.
+Mit dem Projekt verfolge ich zwei Ziele gleichzeitig. Zum einen will ich
+fachlich etwas mitnehmen: Virtualisierung, Linux-Administration,
+Netzwerkgrundlagen und der Betrieb von Diensten über längere Zeit sind Themen,
+die sich schlecht nur aus Vorlesungen lernen lassen. Zum anderen soll am Ende
+etwas stehen, das tatsächlich genutzt wird. Sonst steht der Server nach zwei
+Wochen ungenutzt in der Ecke.
 
 ## Funktionale Anforderungen
 
@@ -43,8 +48,8 @@ hat aber mehrere Nachteile: Abhängigkeitskonflikte zwischen Diensten, kein
 sauberes Zurücksetzen bei Fehlkonfiguration und kein isolierter Spielbereich
 zum Lernen.
 
-Gewählt wurde deshalb **Proxmox VE** als Hypervisor. Jeder Dienst läuft in einem
-eigenen LXC-Container oder einer eigenen VM. Vorteile:
+Ich habe mich deshalb für **Proxmox VE** als Hypervisor entschieden. Jeder
+Dienst läuft in einem eigenen LXC-Container oder einer eigenen VM. Vorteile:
 
 - Fehler in einem Dienst betreffen die anderen nicht
 - Snapshots erlauben gefahrloses Ausprobieren
@@ -52,8 +57,8 @@ eigenen LXC-Container oder einer eigenen VM. Vorteile:
 - Ressourcenzuweisung (RAM, CPU) pro Dienst steuerbar
 - LXC-Container sind deutlich sparsamer als vollwertige VMs
 
-Für die Gameserver ist zusätzlich vorgesehen, **nicht** pro Spiel eine eigene VM
-anzulegen. Der Arbeitsspeicher einer laufenden VM ist weitgehend belegt, auch
+Für die Gameserver habe ich mir zusätzlich vorgenommen, **nicht** pro Spiel
+eine eigene VM anzulegen. Der Arbeitsspeicher einer laufenden VM ist weitgehend belegt, auch
 wenn der Dienst darin gerade ungenutzt ist. Stattdessen soll eine gemeinsame VM
 mit einem Verwaltungspanel (Pterodactyl/Pelican oder vergleichbar) genutzt
 werden, in der einzelne Spielserver bei Bedarf gestartet und gestoppt werden.
@@ -75,3 +80,18 @@ Daraus folgt: 16 GB sind der funktionsfähige Einstieg, 32 GB bieten
 komfortablen Spielraum. Entscheidend für die CPU-Auswahl ist die
 Single-Core-Leistung, da insbesondere Minecraft die Weltsimulation im
 Wesentlichen auf einem Kern ausführt.
+
+## Was ich dabei gelernt habe
+
+- Die Anforderungen vor dem Kauf aufzuschreiben hat sich gelohnt. Vor allem die
+  Einschränkung „immer nur ein Spiel gleichzeitig" senkt den Speicherbedarf
+  deutlich und zieht sich als Designentscheidung bis zur Gameserver-VM in
+  [Kapitel 09](09-gameserver.md) durch.
+- Nichtfunktionale Anforderungen wie Stromverbrauch und Lautstärke sind bei
+  einem Server im Wohnbereich mindestens so wichtig wie die Rechenleistung.
+- Eine grobe Ressourcenrechnung reicht, um eine Größenordnung festzulegen. Sie
+  muss nicht exakt sein, aber sie verhindert Fehlkäufe.
+
+---
+
+[Übersicht](../README.md) · [02 – Hardwareauswahl →](02-hardwareauswahl.md)

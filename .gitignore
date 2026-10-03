@@ -13,3 +13,6 @@
 *.pem
 .env
 wireguard/
+
+# ungeschwärzte Originalbilder
+_originale/
