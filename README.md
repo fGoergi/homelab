@@ -1,6 +1,6 @@
 # Homelab – mein eigener Heimserver mit Proxmox
 
-Ich bin Student und baue einen Heimserver auf, um Virtualisierung, Linux,
+Ich bin 20 Jahre, Student und baue einen Heimserver auf, um Virtualisierung, Linux,
 Netzwerktechnik und den Betrieb von Diensten nicht nur aus der Vorlesung zu
 kennen, sondern selbst zu verantworten. Der Server läuft rund um die Uhr bei
 meinen Eltern; ich verwalte ihn aus meiner eigenen Wohnung per VPN. Darauf
