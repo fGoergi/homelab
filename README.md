@@ -4,7 +4,7 @@ Ich bin 20 Jahre, Student und baue einen Heimserver auf, um Virtualisierung, Lin
 Netzwerktechnik und den Betrieb von Diensten nicht nur aus der Vorlesung zu
 kennen, sondern selbst zu verantworten. Der Server läuft rund um die Uhr bei
 meinen Eltern; ich verwalte ihn aus meiner eigenen Wohnung per VPN. Darauf
-laufen ein netzwerkweiter Werbefilter und Gameserver für meinen Freundeskreis.
+laufen ein netzwerkweiter Adblocker und Gameserver für meine Freunde.
 
 Diese Dokumentation hält nicht nur fest, *was* ich gemacht habe, sondern vor
 allem *warum*: welche Alternativen ich verworfen habe, welche Probleme
